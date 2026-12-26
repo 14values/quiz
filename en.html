@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="en" data-page="en">
+<head>
+<meta charset="utf-8">
+<title>14values (new 8values, unofficial)</title>
+<meta name="description" content="Political ideology test. Answer 100 statements and see where you stand on seven political axes. It builds on 8values and adds recent topics such as AI and the environment.">
+<link rel="canonical" href="https://14values.github.io/quiz/en.html">
+<link rel="alternate" hreflang="ja" href="https://14values.github.io/quiz/ja.html">
+<link rel="alternate" hreflang="en" href="https://14values.github.io/quiz/en.html">
+<link rel="alternate" hreflang="es" href="https://14values.github.io/quiz/es.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://14values.github.io/quiz/zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://14values.github.io/quiz/tw.html">
+<link rel="alternate" hreflang="ko" href="https://14values.github.io/quiz/ko.html">
+<link rel="alternate" hreflang="x-default" href="https://14values.github.io/quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="14values">
+<meta property="og:title" content="14values (new 8values, unofficial)">
+<meta property="og:description" content="Political ideology test. Answer 100 statements and see where you stand on seven political axes. It builds on 8values and adds recent topics such as AI and the environment.">
+<meta property="og:url" content="https://14values.github.io/quiz/en.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://14values.github.io/quiz/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" id="font" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121214);--ink:light-dark(#141416,#f3f3f1);--sub:light-dark(#55555c,#b3b3ba);--line:light-dark(#d9d9de,#36363c);--soft:light-dark(#f2f2f4,#1e1e22);--yes:light-dark(#1550c4,#2f6fe8);--yes2:light-dark(#d3e1fb,#1c3159);--no:light-dark(#c92f22,#d8463a);--no2:light-dark(#fbdcd8,#55231f);
+--disp:"Dela Gothic One","Hiragino Sans","Noto Sans JP",sans-serif;--body:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;--pad:max(16px,4vw)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root:lang(zh){--disp:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--body:var(--disp)}
+:root:lang(zh-Hant){--disp:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--body:var(--disp)}
+:root:lang(ko){--disp:"Black Han Sans","Apple SD Gothic Neo","Noto Sans KR",sans-serif;--body:"Noto Sans KR","Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.75 var(--body);overflow-x:clip;line-break:strict;-webkit-text-size-adjust:100%}
+:lang(en) body,:lang(es) body{line-height:1.6}
+h1,h2,h3,p{margin:0}
+h1,h2,.big{font-family:var(--disp);font-weight:400;line-height:1.2;text-wrap:balance}
+:lang(zh) :is(h1,h2,.big){font-weight:900}
+h1{font-size:clamp(32px,6vw,52px);overflow-wrap:break-word}h2{font-size:clamp(22px,3.4vw,30px)}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:var(--pad)}
+.sub{color:var(--sub)}
+button,select{font:inherit;font-weight:700;line-height:1.4;color:inherit;cursor:pointer;min-height:48px;border:2px solid var(--ink);background:var(--bg);padding:10px 20px;border-radius:4px;touch-action:manipulation}
+button.main{background:var(--ink);color:var(--bg)}
+:is(button,summary,a,select):focus-visible{outline:3px solid var(--yes);outline-offset:3px}
+button:disabled{opacity:.35;cursor:default}
+a{color:inherit}
+summary{cursor:pointer;font-weight:700;min-height:44px;padding-block:10px}
+[hidden]{display:none!important}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ic{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center}
+.ic svg,.lang svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* 上の行：戻るボタンと言語 */
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px var(--pad);min-height:60px}
+.bar button{border:0;background:none;padding:8px 0;min-height:44px;font-size:15px;color:var(--sub)}
+.lang{position:relative;margin-left:auto;display:flex;align-items:center}
+.lang svg{position:absolute;left:12px;width:20px;height:20px;pointer-events:none}
+.lang::after{content:"";position:absolute;right:14px;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
+.lang select{appearance:none;font-size:16px;min-height:44px;padding:8px 34px 8px 40px;border-width:1.5px;border-radius:22px}
+/* 思想のカード */
+.ideo{display:grid;gap:22px}
+.ideo>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 16px;align-content:start}
+.ideo h3{font-size:18px;line-height:1.5}
+.ideo p{grid-column:1/-1;font-size:15px;line-height:1.7}
+.ideo .m{grid-column:1/-1;height:8px;background:var(--soft);border-radius:4px;overflow:hidden}
+.ideo .m i{display:block;height:100%;background:var(--ink)}
+.wk{font-size:15px;font-weight:700;display:flex;flex-wrap:wrap;gap:0 18px;grid-column:1/-1}
+.wk a{display:inline-block;padding-block:8px}
+.all{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));padding-top:14px}
+@media(max-width:600px){
+ .row.btns{display:grid;grid-template-columns:1fr 1fr;width:100%}.row.btns .main,.row.btns .wide{grid-column:1/-1}
+ .row.btns button{padding-inline:8px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bar"><button id="nav" hidden="">Back to start</button><label class="lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c4 4 4 14 0 18M12 3c-4 4-4 14 0 18"></path></svg><select id="lang" aria-label="Language"><option value="ja">日本語</option><option value="en">English</option><option value="es">Español</option><option value="zh">简体中文</option><option value="tw">繁體中文</option><option value="ko">한국어</option></select></label></div>
+
+<main id="home">
+<style>
+#home header{padding-block:clamp(8px,2vw,24px) clamp(18px,3vw,32px);display:grid;gap:16px}
+#home header p{max-width:38em}
+#ttl{line-height:1.3}#ttl span{display:inline-block;font-size:.6em}
+.flag{display:grid}
+.band{display:flex}
+button.side{border:0;border-radius:0;padding:14px var(--pad);display:flex;align-items:center;gap:14px;text-align:left;min-height:104px}
+button.side.r{flex-direction:row-reverse;text-align:right}
+button.side:focus-visible{outline-offset:-5px;outline-color:currentColor}
+.side .ic{border:2px solid currentColor}
+.side b{display:block;font:400 clamp(20px,3.6vw,34px)/1.2 var(--disp);white-space:nowrap}
+:lang(zh) .side b{font-weight:900}
+.side small{display:block;font-size:14px;line-height:1.55;font-weight:700;max-width:30em;margin-top:4px;text-wrap:balance}
+@media(hover:hover){.side:hover .ic{background:currentColor}.side:hover .ic svg{stroke:var(--on)}}
+.about{padding-block:clamp(32px,6vw,72px);display:grid;gap:clamp(22px,3vw,32px)}
+.about ul{margin:0;padding-left:1.3em;display:grid;gap:12px;max-width:44em}
+.about details p{max-width:44em;margin-bottom:10px}
+@media(max-width:600px){
+ #home header{gap:14px;padding-top:2px}
+ button.side{min-height:68px;padding:10px 14px;gap:10px;width:50%!important}
+ .side small{display:none}
+ .side b{font-size:22px}
+ :is(:lang(en),:lang(es)) .side b{font-size:clamp(15px,4.6vw,20px)}
+}
+</style>
+<header class="wrap">
+  <h1 id="ttl">14values <span>(new 8values, unofficial)</span></h1>
+  <p id="lead">Answer 100 statements and see where you stand on seven political axes. It builds on <a href="https://github.com/8values/8values.github.io" target="_blank" rel="noopener">8values</a> and adds recent topics such as AI and the environment.</p>
+  <div class="row btns"><button class="main" id="resume" hidden="">Continue (0 of 100 answered)</button><button class="main" id="start">Start the test</button><button id="last" class="wide" data-t="last" hidden="">See my last result</button></div>
+  <p class="sub" data-t="time">Takes 10 to 15 minutes. You can stop and pick up again later in the same browser.</p>
+</header>
+<div class="flag" id="legend"><div class="band"><button class="side" style="width:52%;background:#e23b34;color:#fff;--on:#e23b34" data-ax="0" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"></path></svg></span><span><b>Equality</b><small>The gap between rich and poor should be smaller. Supports taxes and welfare.</small></span></button><button class="side r" style="width:48%;background:#00796b;color:#fff;--on:#00796b" data-ax="0" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11v9h16v-9M3 10l2-6h14l2 6a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0zM10 20v-5h4v5"></path></svg></span><span><b>Markets</b><small>Free competition matters most. Supports tax cuts and privatisation.</small></span></button></div><div class="band"><button class="side" style="width:46%;background:#4db8f5;color:#111;--on:#4db8f5" data-ax="1" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c4 4 4 14 0 18M12 3c-4 4-4 14 0 18"></path></svg></span><span><b>World</b><small>Cooperation between countries matters most. Welcomes immigration.</small></span></button><button class="side r" style="width:54%;background:#ff9d1f;color:#111;--on:#ff9d1f" data-ax="1" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h14l-4 4.5l4 4.5H5"></path></svg></span><span><b>Nation</b><small>The national interest matters most. Supports a stronger defence.</small></span></button></div><div class="band"><button class="side" style="width:54%;background:#ffe135;color:#111;--on:#ffe135" data-ax="2" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 7.6-1.8M12 15v2"></path></svg></span><span><b>Liberty</b><small>Individual rights matter most. Opposes state surveillance and control.</small></span></button><button class="side r" style="width:46%;background:#3447b5;color:#fff;--on:#3447b5" data-ax="2" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l4.5 5L12 5l4.5 7L21 7l-2 12H5z"></path></svg></span><span><b>Authority</b><small>A strong government is needed. Values safety and order.</small></span></button></div><div class="band"><button class="side" style="width:47%;background:#8d2fa8;color:#fff;--on:#8d2fa8" data-ax="3" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h5v-5h5v-5h5V3M14.5 6.5L18 3l3.5 3.5"></path></svg></span><span><b>Progress</b><small>Old customs should change. Supports different ways of living.</small></span></button><button class="side r" style="width:53%;background:#9ccc4a;color:#111;--on:#9ccc4a" data-ax="3" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-6l9 6zM5.5 9v8M10 9v8M14 9v8M18.5 9v8M3 21h18"></path></svg></span><span><b>Tradition</b><small>Long-held values matter most. Values family and morality.</small></span></button></div><div class="band"><button class="side" style="width:53%;background:#2fd4d0;color:#111;--on:#2fd4d0" data-ax="4" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 5 10l-2 4H9l-2-4c0-3 1-7 5-10zM7 12l-3 3v4l4-3M17 12l3 3v4l-4-3M12 19v3M10.4 9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0"></path></svg></span><span><b>Innovation</b><small>New technology such as AI should be used as much as possible.</small></span></button><button class="side r" style="width:47%;background:#a14a22;color:#fff;--on:#a14a22" data-ax="4" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8.5 12l2.5 2.5l4.5-5"></path></svg></span><span><b>Caution</b><small>New technology should be proven safe before it is used.</small></span></button></div><div class="band"><button class="side" style="width:46%;background:#1f7a3a;color:#fff;--on:#1f7a3a" data-ax="5" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18C3 10 10 4 20 4c0 10-5 17-14 14M4 21c2-6 6-9 10-11"></path></svg></span><span><b>Ecology</b><small>Protecting the environment matters more than the economy.</small></span></button><button class="side r" style="width:54%;background:#d3d3da;color:#111;--on:#d3d3da" data-ax="5" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l5.5 4v-4l5.5 4V3h4.5L21 21zM7.5 17.5h2M13 17.5h2"></path></svg></span><span><b>Growth</b><small>The economy and development matter more than the environment.</small></span></button></div><div class="band"><button class="side" style="width:51%;background:#ff8fb1;color:#111;--on:#ff8fb1" data-ax="6" data-r="0"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M2.5 20c0-4 3-6.5 6.5-6.5s6.5 2.5 6.5 6.5M15 5.2a3 3 0 0 1 0 5.6M18 14.2c2.200 .8 3.500 2.800 3.500 5.800"></path></svg></span><span><b>People</b><small>The public should decide important matters directly.</small></span></button><button class="side r" style="width:49%;background:#22303f;color:#fff;--on:#22303f" data-ax="6" data-r="1"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5l10 5l-10 5zM6 11.500v5c3 3 9 3 12 0v-5M22 9v6"></path></svg></span><span><b>Experts</b><small>Politics should be left to experts and parliament.</small></span></button></div></div>
+<div class="wrap"><p class="sub" data-t="hint" style="padding-top:12px">Tap an icon to read what each side means.</p></div>
+<div class="about wrap">
+  <h2 data-t="diffH">What is different from 8values</h2>
+  <ul id="diff"><li>We kept the four original axes (economy, diplomacy, government, society) and added three: technology, environment and decision-making. The original four have 64 statements and the new three have 36.</li><li>8values counts environmental protection as part of “progress”. Here it has its own axis, so conservatives who care about the environment are easier to place.</li><li>On every axis, the same number of statements lean each way.</li><li>Topics that are hard to answer in some countries, such as gun ownership or the EU, are left out. No statement is about one country’s system or parties.</li></ul>
+  <div>
+    <details id="allbox"><summary data-t="allH">All 56 ideologies</summary><div class="ideo all" id="all"><div><h3>Anarcho-communism</h3><p class="sub">Wants to abolish the state and private property and share everything according to need.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Anarchist_communism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Anarcho-syndicalism</h3><p class="sub">Wants to abolish the state and have trade unions run companies and industries.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Anarcho-syndicalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Trotskyism</h3><p class="sub">Believes socialism cannot succeed in one country alone and calls for world revolution.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Trotskyism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Marxism</h3><p class="sub">Sees history as a struggle between classes and wants factories and land to be owned in common.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Marxism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Leninism</h3><p class="sub">Believes a small, trained party should lead the revolution and guide the country.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Leninism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Stalinism and Maoism</h3><p class="sub">A powerful party and state control the economy and society to build socialism in one country.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Stalinism" target="_blank" rel="noopener">Wikipedia: Stalinism</a><a href="https://en.wikipedia.org/wiki/Maoism" target="_blank" rel="noopener">Wikipedia: Maoism</a></div></div><div><h3>State socialism</h3><p class="sub">The state owns the main industries and shares out the wealth.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/State_socialism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Libertarian socialism</h3><p class="sub">Wants economic equality but opposes a strong state.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Libertarian_socialism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Democratic socialism</h3><p class="sub">Wants to move from capitalism toward socialism through elections and parliament.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Democratic_socialism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Eco-socialism</h3><p class="sub">Blames capitalism for the environmental crisis and looks to socialism for the answer.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Eco-socialism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Degrowth</h3><p class="sub">Believes we should stop chasing economic growth and consume less.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Degrowth" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Green anarchism</h3><p class="sub">Opposes both the state and industrial society. Its ideal is small communities living with nature.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Green_anarchism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Green politics</h3><p class="sub">Puts the environment first and also values peace and citizen participation.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Green_politics" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Progressivism</h3><p class="sub">Wants to change society actively to end discrimination and inequality.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Progressivism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Social democracy</h3><p class="sub">Keeps the market economy but reduces inequality with higher taxes and generous welfare.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Social_democracy" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Social liberalism</h3><p class="sub">Values individual freedom and sees education and welfare as necessary for it.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Social_liberalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Liberalism</h3><p class="sub">Values individual rights, the rule of law and an open economy.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Liberalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Liberal internationalism</h3><p class="sub">Wants countries to cooperate more through international organisations and free trade.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Liberal_internationalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>World federalism</h3><p class="sub">Wants a world government to deal with war and global problems.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/World_federalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Pacifism</h3><p class="sub">Opposes military force and believes disputes should be settled by talking.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Pacifism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Supply-side progressivism</h3><p class="sub">Wants fewer rules so that more housing and energy can be built. Also called “abundance”.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Supply-side_progressivism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Ecomodernism</h3><p class="sub">Believes technology such as nuclear power allows both economic growth and a protected environment.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Ecomodernism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Technocracy</h3><p class="sub">Believes experts, not politicians, should run the country using data.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Technocracy" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Digital democracy</h3><p class="sub">Wants to use the internet and AI so that more people can take part in politics.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/E-democracy" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Centrism</h3><p class="sub">Avoids both extremes and picks practical answers issue by issue.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Centrism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Left-wing populism</h3><p class="sub">Criticises the rich and big business and wants politics for ordinary people.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Left-wing_populism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Left-wing nationalism</h3><p class="sub">Wants national independence from foreign influence and more equality among citizens.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Left-wing_nationalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Welfare nationalism</h3><p class="sub">Supports generous welfare but believes citizens should come first.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Welfare_chauvinism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Economic nationalism</h3><p class="sub">Uses tariffs and subsidies to protect domestic industry and jobs.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Economic_nationalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Communitarianism</h3><p class="sub">Believes duties to family and community matter as well as individual freedom.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Communitarianism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Distributism</h3><p class="sub">Believes property should be spread among many families and small shops, not held by big business or the state.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Distributism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Agrarianism</h3><p class="sub">Values farming and rural life and opposes urbanisation and industrialisation.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Agrarianism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Religious socialism</h3><p class="sub">Wants an equal society that helps the poor, based on religious teaching.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Religious_socialism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Christian democracy</h3><p class="sub">Builds on Christian values and also supports welfare and international cooperation. A centre-right tradition common in Europe.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Christian_democracy" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Welfare conservatism</h3><p class="sub">Protects tradition and order while the state plays an active part in the economy and welfare.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Paternalistic_conservatism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Green conservatism</h3><p class="sub">Sees nature and the landscape as part of the heritage to be protected.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Green_conservatism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Postliberal conservatism</h3><p class="sub">Criticises both individualism and the free market and wants to restore family and community ties.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Postliberalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Moderate conservatism</h3><p class="sub">Values existing institutions and changes only what is needed, little by little.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Centre-right_politics" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Conservatism</h3><p class="sub">Values tradition, order and small government. Opposes sudden reform.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Conservatism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>National conservatism</h3><p class="sub">Wants to protect national sovereignty and traditional culture and to control immigration strictly.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/National_conservatism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Right-wing populism</h3><p class="sub">Criticises elites and the media and puts the nation’s own people first.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Right-wing_populism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Neoconservatism</h3><p class="sub">Supports a strong military and free markets and wants to spread its country’s values abroad.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Neoconservatism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Neoliberalism</h3><p class="sub">Wants growth through deregulation, privatisation and free trade.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Neoliberalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Classical liberalism</h3><p class="sub">Limits the role of government to protect individual freedom and free trade.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Classical_liberalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Libertarianism</h3><p class="sub">Believes government should stay out of the economy and private life as long as nobody is harmed.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Libertarianism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Conservative libertarianism</h3><p class="sub">Supports small government and traditional values and opposes involvement abroad.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Libertarian_conservatism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Techno-libertarianism</h3><p class="sub">Believes engineers and entrepreneurs improve society and wants as few rules as possible.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Technolibertarianism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Accelerationism</h3><p class="sub">Puts the fastest possible progress in AI and other technology above everything else.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Effective_accelerationism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Anarcho-capitalism</h3><p class="sub">Wants to abolish the state and leave even police and courts to private companies.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Anarcho-capitalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Individualist anarchism</h3><p class="sub">Puts living freely, bound by neither the state nor social convention, above everything else.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Individualist_anarchism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Developmental dictatorship</h3><p class="sub">Restricts political freedom in order to speed up economic development.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Developmental_state" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>State capitalism</h3><p class="sub">Uses markets, but the state directs important industries and companies.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/State_capitalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Neoreaction</h3><p class="sub">Opposes democracy and believes a few capable people should run the country like a company.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Dark_Enlightenment" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Religious fundamentalism</h3><p class="sub">Follows religious teaching strictly and wants law and society to do the same.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Fundamentalism" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Reactionism</h3><p class="sub">Opposes modern changes and wants to return to the society of the past.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Reactionary" target="_blank" rel="noopener">Wikipedia</a></div></div><div><h3>Fascism</h3><p class="sub">Places the state or the nation above the individual and crushes opposition by force.</p><div class="wk"><a href="https://en.wikipedia.org/wiki/Fascism" target="_blank" rel="noopener">Wikipedia</a></div></div></div></details>
+    <details><summary data-t="scoreH">How scoring works</summary><div id="score"><p>The method is the same as 8values. Each statement carries points. “Strongly agree” counts 1 times, “agree” 0.5, “neutral” 0, “disagree” −0.5 and “strongly disagree” −1. The total divided by the maximum gives the percentage.</p><p>The closest ideologies are the ones whose numbers on the seven axes are nearest to yours. The three new axes count a little less. Because results tend to gather near 50%, your distance from the centre is multiplied by 1.35 for this comparison. The numbers for each ideology are estimates made for this test. They have no academic basis.</p></div></details>
+    <details><summary data-t="credH">Credits and license</summary><p data-t="cred">Some of the statements, the scoring method and the result page are based on 8values (MIT License). This is not the official 8values site.</p>
+<p lang="en" style="font-size:13px;line-height:1.6" class="sub">The MIT License. Copyright (c) 2020 8values. http://8values.github.io. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p></details>
+  </div>
+</div>
+</main>
+
+<main id="quiz" hidden="">
+<style>
+#quiz{max-width:720px;margin-inline:auto;padding:4px 16px 40px}
+#qnum{font-weight:700;margin-bottom:8px;display:block}
+#pb{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}
+#pb i{display:block;height:100%;background:var(--ink);transition:width .2s}
+#qtext{font-size:clamp(22px,3.6vw,28px);line-height:1.55;font-weight:900;min-height:7em;display:grid;align-content:center;padding-block:16px;word-break:auto-phrase}
+:lang(ko) #qtext{word-break:keep-all}
+#qnote{font-size:15px;font-weight:500;line-height:1.7;color:var(--sub);margin-top:8px}
+#ans{display:grid;gap:10px}
+#ans button{min-height:56px;border:2px solid transparent;font-size:17px}
+#ans .a0{background:var(--yes);color:#fff}#ans .a1{background:var(--yes2)}#ans .a2{background:var(--soft)}#ans .a3{background:var(--no2)}#ans .a4{background:var(--no);color:#fff}
+#ans button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--bg) inset}
+#ans small{font-size:13px;margin-left:8px}
+@media(hover:hover){#ans button:hover{border-color:var(--ink)}}
+.qnav{display:flex;justify-content:space-between;margin-top:18px}
+.keys{font-size:14px;text-align:center;margin-top:14px}
+@media(hover:none),(max-width:600px){.keys{display:none}}
+@media(max-width:600px){
+ /* 答えを画面の下に置き、親指で押せるようにする */
+ #quiz{min-height:calc(100svh - 60px);display:flex;flex-direction:column;padding:0 14px calc(14px + env(safe-area-inset-bottom,0px))}
+ #qtext{flex:1;min-height:5.5em;font-size:clamp(21px,6vw,26px)}
+ #ans{gap:8px}
+ #ans button{min-height:54px;border-radius:8px}
+ .qnav{margin-top:8px}
+ .qnav button{border:0;padding-inline:6px;min-height:44px}
+}
+</style>
+<span id="qnum"></span>
+<div id="pb"><i></i></div>
+<div id="qtext" aria-live="polite"></div>
+<div id="ans"></div>
+<div class="qnav"><button id="back" data-t="back">Back</button><button id="fwd"></button></div>
+<p class="keys sub" data-t="keys">You can also press 1 to 5. The left arrow goes back.</p>
+</main>
+
+<main id="result" hidden="">
+<style>
+.rhead{padding-block:clamp(6px,2vw,20px) clamp(14px,3vw,28px);display:grid;gap:8px}
+.rhead h1{word-break:auto-phrase}
+.rhead p{max-width:40em}
+.ax{padding-block:10px 0}
+.ax .cap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:4px 12px;padding:0 var(--pad) 6px}
+.ax .cap b{font:400 clamp(17px,2.6vw,24px)/1.3 var(--disp);white-space:nowrap}
+:lang(zh) .ax .cap b{font-weight:900}
+.ax .cap b span{font:700 .82em/1 var(--body);margin-inline:.35em}
+.ax .cap p{text-align:center;font-weight:700;font-size:15px;line-height:1.4}
+.track{height:64px;position:relative;display:flex}
+.track i{display:block;height:100%}
+.track button{position:absolute;top:8px;width:48px;height:48px;min-height:0;padding:0;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 2px #141416}
+.track button:first-of-type{left:max(12px,calc(4vw - 8px))}.track button:last-of-type{right:max(12px,calc(4vw - 8px))}
+.track .ic{width:100%;height:100%}
+@media(max-width:600px){
+ .ax .cap{grid-template-columns:1fr 1fr;padding-inline:14px}
+ .ax .cap p{grid-column:1/-1;order:-1;text-align:left;font-size:14px;color:var(--sub)}
+ .ax .cap b:last-child{text-align:right}
+ .track{height:60px}.track button{top:6px}
+}
+.sec{padding-block:clamp(32px,5vw,56px) 0;display:grid;gap:16px}
+.seg{display:flex;max-width:420px}
+.seg button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding-inline:12px;border-radius:0}
+.seg button:first-child{border-radius:4px 0 0 4px}.seg button:last-child{border-radius:0 4px 4px 0;margin-left:-2px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;flex:none}
+#card{max-width:100%;height:auto;max-height:min(78vh,720px);display:block;border:1px solid var(--line)}
+#log h3{font-size:16px;margin:22px 0 4px}
+#log ul{list-style:none;margin:0;padding:0}
+#log li{display:grid;grid-template-columns:minmax(0,1fr) 7em;gap:12px;padding-block:9px;border-top:1px solid var(--line);font-size:15px;line-height:1.6}
+#log li b{text-align:right}
+#msg:empty{display:none}
+</style>
+<header class="rhead wrap">
+  <p class="sub" id="rlead"></p>
+  <h1 id="rname"></h1>
+  <p id="rdesc"></p>
+  <div class="wk" id="rwiki"></div>
+</header>
+<div id="flag"></div>
+<div class="wrap" style="padding-bottom:64px">
+  <p class="sub" data-t="hint" style="padding-top:12px">Tap an icon to read what each side means.</p>
+  <section class="sec"><h2 data-t="nearH">Closest ideologies</h2><p class="sub" data-t="nearNote">The ideology match is a rough guide. The seven axes above are more accurate.</p><div class="ideo" id="near"></div><p id="far"></p></section>
+  <section class="sec"><h2 data-t="saveH" id="shapeh">Save your result</h2><div class="seg" role="group" aria-labelledby="shapeh"><button data-shape="p"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7z"></path></svg><span data-t="tall">Portrait</span></button><button data-shape="l"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3z"></path></svg><span data-t="wide">Landscape</span></button></div><img id="card" alt="Image of the results on all seven axes"><p id="msg" role="status"></p><div class="row btns"><button class="main" id="save" data-t="save" hidden="">Save image</button><button class="wide" id="share" data-t="share" hidden="">Share image</button><button class="wide" id="copy" data-t="copy">Copy as text</button><button id="again" data-t="again">Take it again</button><button id="top" data-t="top">Back to start</button></div></section>
+  <section class="sec" id="logsec"><details><summary data-t="log">See my answers</summary><div id="log"></div></details></section>
+</div>
+</main>
+
+<dialog id="sheet" aria-labelledby="sh">
+<style>
+#sheet{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(600px,calc(100vw - 32px));max-width:none;max-height:min(88vh,760px);border-radius:12px;overflow:auto;overscroll-behavior:contain}
+#sheet::backdrop{background:rgb(0 0 0/.55)}
+.shh{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px 10px;z-index:1}
+.shh button{padding:8px 16px;min-height:44px}
+.shb{padding:0 20px 24px;display:grid;gap:16px}
+.val{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;padding:16px;border-radius:8px}
+.val b{font:400 22px/44px var(--disp)}
+:lang(zh) .val b{font-weight:900}
+.val .ic{border:2px solid currentColor}
+.val p{grid-column:1/-1;font-weight:700;font-size:15px;line-height:1.65}
+.val.on{outline:3px solid var(--ink);outline-offset:2px}
+.shb h3{font-size:15px;margin-bottom:4px}
+.shb ol{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.shb li{display:flex;justify-content:space-between;gap:12px;padding:6px 12px;border-left:10px solid;font-size:15px;line-height:1.5;background:var(--soft)}
+.shb li.me{background:var(--ink);color:var(--bg);font-weight:700}
+@media(max-width:600px){#sheet{width:100%;margin:auto 0 0;border-radius:18px 18px 0 0;max-height:88svh}.shb{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}#sheet[open]{animation:up .22s ease-out}}
+@keyframes up{from{transform:translateY(40%)}}
+</style>
+<div class="shh"><h2 id="sh"></h2><button id="shx" data-t="closeBtn">Close</button></div>
+<div class="shb" id="shb"></div>
+</dialog>
+
+<script>
+/* ===== 言語に関係しないデータ =====
+   軸: 左が100、右が0。lc/rc は帯の色、lt/rt はその上の文字の色、li/ri はアイコン */
+const AXES=[
+ {k:'econ',lc:'#e23b34',lt:'#fff',rc:'#00796b',rt:'#fff',
+  li:'M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z',
+  ri:'M4 11v9h16v-9M3 10l2-6h14l2 6a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0zM10 20v-5h4v5'},
+ {k:'dipl',lc:'#4db8f5',lt:'#111',rc:'#ff9d1f',rt:'#111',
+  li:'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c4 4 4 14 0 18M12 3c-4 4-4 14 0 18',
+  ri:'M5 21V4h14l-4 4.5l4 4.5H5'},
+ {k:'govt',lc:'#ffe135',lt:'#111',rc:'#3447b5',rt:'#fff',
+  li:'M5 11h14v10H5zM8 11V7a4 4 0 0 1 7.6-1.8M12 15v2',
+  ri:'M3 7l4.5 5L12 5l4.5 7L21 7l-2 12H5z'},
+ {k:'scty',lc:'#8d2fa8',lt:'#fff',rc:'#9ccc4a',rt:'#111',
+  li:'M3 21h5v-5h5v-5h5V3M14.5 6.5L18 3l3.5 3.5',
+  ri:'M3 9l9-6l9 6zM5.5 9v8M10 9v8M14 9v8M18.5 9v8M3 21h18'},
+ {k:'tech',lc:'#2fd4d0',lt:'#111',rc:'#a14a22',rt:'#fff',
+  li:'M12 2c4 3 5 7 5 10l-2 4H9l-2-4c0-3 1-7 5-10zM7 12l-3 3v4l4-3M17 12l3 3v4l-4-3M12 19v3M10.4 9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0',
+  ri:'M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8.5 12l2.5 2.5l4.5-5'},
+ {k:'env',lc:'#1f7a3a',lt:'#fff',rc:'#d3d3da',rt:'#111',
+  li:'M6 18C3 10 10 4 20 4c0 10-5 17-14 14M4 21c2-6 6-9 10-11',
+  ri:'M3 21V10l5.5 4v-4l5.5 4V3h4.5L21 21zM7.5 17.5h2M13 17.5h2'},
+ {k:'rule',lc:'#ff8fb1',lt:'#111',rc:'#22303f',rt:'#fff',
+  li:'M5.5 8a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M2.5 20c0-4 3-6.5 6.5-6.5s6.5 2.5 6.5 6.5M15 5.2a3 3 0 0 1 0 5.6M18 14.2c2.200 .8 3.500 2.800 3.500 5.800',
+  ri:'M2 9l10-5l10 5l-10 5zM6 11.500v5c3 3 9 3 12 0v-5M22 9v6'}
+];
+/* 質問の重み。並びは各言語の q と同じ。順番を変えると保存済みの回答がずれるので、追加は末尾へ */
+const QW=[
+ {econ:10},{econ:-10},{econ:10},{econ:-10},{econ:10},{econ:-10},{econ:10},{econ:-10,scty:-3},
+ {econ:10,govt:-5},{econ:-10},{econ:10},{econ:-10},{econ:10},{econ:-10},{econ:10},{econ:-10},
+ {dipl:10},{dipl:-10},{dipl:10},{dipl:-10,govt:-3},{dipl:10},{dipl:-10},{dipl:10},{dipl:-10,econ:3},
+ {dipl:10},{dipl:-10},{dipl:10},{dipl:-10},{dipl:10},{dipl:-10},{dipl:10},{dipl:-10,scty:-5},
+ {govt:10},{govt:-10},{govt:10},{govt:-10},{govt:10,scty:3},{govt:-10},{govt:10},{govt:-10},
+ {govt:10},{govt:-10},{govt:10,dipl:3},{govt:-10},{govt:10},{govt:-10,tech:-3},{govt:10},{govt:-8,scty:5},
+ {scty:10,govt:3},{scty:-10},{scty:10,govt:-3},{scty:-10},{scty:10},{scty:-10},{scty:10},{scty:-10},
+ {scty:10},{scty:-10},{scty:10},{scty:-10},{scty:10,dipl:5},{scty:-10,govt:-3},{scty:10,dipl:5},{scty:-10},
+ {tech:10},{tech:-10,dipl:3},{tech:10,econ:-3},{tech:-10},{tech:10,scty:3},{tech:-10},{tech:10},{tech:-10},
+ {tech:10,env:-3},{tech:-10},{tech:10},{tech:-10,dipl:5},{env:10},{env:-10},{env:10},{env:-10,dipl:-3},
+ {env:10},{env:-10},{env:10},{env:-10},{env:10},{env:-10,tech:3},{env:10},{env:-10},
+ {rule:10},{rule:-10},{rule:10},{rule:-10},{rule:10},{rule:-10},{rule:10},{rule:-10},
+ {rule:10,govt:-3},{rule:-10},{rule:10},{rule:-10}
+];
+/* 思想の座標 [経済,外交,統治,社会,技術,環境,決め方]。並びは各言語の id と同じ */
+const IS=[
+ [100,60,96,90,40,70,80],
+ [84,55,95,72,45,50,78],
+ [98,96,42,80,62,45,58],
+ [96,74,46,78,65,45,58],
+ [96,48,18,74,70,30,20],
+ [96,18,4,58,66,10,28],
+ [80,28,24,58,60,32,38],
+ [82,76,86,80,45,68,72],
+ [80,66,62,80,45,70,60],
+ [84,72,60,78,28,95,58],
+ [72,68,62,58,12,96,58],
+ [70,62,95,60,8,95,72],
+ [62,72,70,82,36,88,58],
+ [64,74,62,94,52,74,48],
+ [68,64,58,68,52,62,38],
+ [58,66,70,72,55,60,38],
+ [46,62,72,64,58,52,42],
+ [48,84,60,66,58,60,26],
+ [58,99,50,68,60,66,34],
+ [62,88,74,60,34,66,54],
+ [56,62,56,72,84,48,32],
+ [48,60,54,62,88,68,24],
+ [52,56,32,58,74,52,6],
+ [54,62,70,68,80,56,78],
+ [50,50,50,50,50,50,50],
+ [76,46,50,64,40,56,88],
+ [74,18,48,60,46,48,64],
+ [70,14,34,28,40,36,70],
+ [52,12,42,44,62,24,52],
+ [64,48,44,30,36,58,50],
+ [64,46,58,16,26,60,60],
+ [60,26,52,14,10,76,62],
+ [80,60,50,22,34,62,52],
+ [58,62,46,26,46,56,32],
+ [62,34,38,26,52,38,34],
+ [46,40,48,20,24,84,42],
+ [62,28,26,14,26,44,54],
+ [42,42,48,34,52,44,34],
+ [30,34,38,18,50,32,38],
+ [42,14,28,14,44,26,64],
+ [40,18,40,28,50,18,90],
+ [24,22,32,24,64,24,24],
+ [18,60,52,56,68,30,24],
+ [24,58,78,56,60,38,44],
+ [12,54,90,60,66,28,56],
+ [14,22,76,16,46,22,70],
+ [12,54,82,68,96,24,42],
+ [34,50,50,72,99,12,30],
+ [2,50,99,50,66,24,58],
+ [42,54,99,64,48,50,64],
+ [32,28,10,40,82,8,12],
+ [48,18,16,44,82,18,10],
+ [8,28,14,14,88,22,4],
+ [44,24,8,2,16,42,32],
+ [36,28,36,4,16,46,34],
+ [42,2,2,12,56,18,48]
+];
+const LANG={};
+/* ===== 言語ごとの文章 =====
+   ax: 軸名, 左, 右, 何の軸か, 左の説明, 右の説明, 話題, 7段階の名前
+   id: 名前|説明|Wikipediaの記事名（;で複数、空なら英語版へのリンク） */
+</script>
+<script>
+LANG.ja={name:'日本語',
+ui:{title:'14values (新8values 非公式)',lead:'100個の質問に答えると、あなたの政治的な考え方を7つの軸で診断します。{8v}をもとに、AIや環境などの最近の話題を加えました。',start:'テストを始める',restart:'最初から始める',resume:'続きから（{c}/{n}問 回答済み）',last:'前回の結果を見る',time:'10〜15分ほどかかります。途中でやめても、同じブラウザなら続きから再開できます。',hint:'アイコンをタップすると説明が出ます。',
+diffH:'8valuesとの違い',diff:['元の4つの軸（経済、外交、統治、社会）に、技術、環境、決め方の3つを加えました。元の4軸が64問、新しい3軸が36問です。','8valuesでは環境保護が「進歩」に含まれていましたが、別の軸に分けました。環境を大事にする保守の人も判定しやすくなります。','「賛成」が平等になる質問と市場になる質問など、どの軸でも左右の質問を同じ数にしました。','銃の所持やEUなど、国によって答えにくい質問は外しました。一つの国だけの制度や政党についての質問もありません。'],
+scoreH:'採点方法',score:['計算方法は8valuesと同じです。質問ごとに点数が決まっていて、「強く賛成」なら1倍、「賛成」なら0.5倍、「中立」なら0倍、「反対」なら−0.5倍、「強く反対」なら−1倍で足します。合計を満点で割ったものが結果の%です。','近い思想は、7つの軸の数値がどれだけ近いかで選びます。このとき、新しい3つの軸は少し軽めに計算します。また、結果は50%の近くに集まりやすいので、中央からの差を1.35倍にして比べます。それぞれの思想の数値は、このテストのために決めた目安です。学術的な根拠のある数値ではありません。'],
+credH:'クレジットとライセンス',cred:'質問の一部、採点方法、結果画面は8values（MIT License）をもとにしています。8valuesの公式サイトではありません。',
+allH:'56種類の思想をすべて見る',qnum:'{a} / {n}問',quit:'保存して中断',back:'前の質問',fwd:'次の質問',see:'結果を見る',ans:['強く賛成','賛成','中立・わからない','反対','強く反対'],prev:'前の回答',keys:'キーボードの1〜5でも答えられます。←で前の質問に戻ります。',
+mine:'あなたに一番近い思想',shared:'この結果に一番近い思想',nearH:'近い思想',nearNote:'思想の判定は目安です。上の7つの軸の結果のほうが正確です。',close:'近さ',far:'一番遠い思想は「{x}」です。',saveH:'結果を保存する',tall:'縦長',wide:'横長',share:'画像を共有',save:'画像を保存',copy:'結果をコピー',again:'もう一度受ける',top:'最初の画面へ',log:'自分の回答を見る',wiki:'Wikipedia',wikiEn:'Wikipedia（英語版）',copied:'コピーしました。',copyFail:'コピーできませんでした。上の画像を長押しか右クリックで保存してください。',saved:'画像を保存しました。',saveFail:'保存できませんでした。画像を長押しか右クリックでも保存できます。',closeBtn:'閉じる',topics:'質問に出る話題',scale:'結果の段階',you:'あなた',next:'次に近い思想：',alt:'7軸の結果をまとめた画像',sep:'、'},
+ax:[
+['経済','平等','市場','富をどう分けるかについての考え方です。','格差を小さくするべきだと考えます。増税や福祉に賛成します。','自由な競争が大事だと考えます。減税や民営化に賛成します。','税金、福祉、医療、物価、相続',['共産主義的','社会主義的','再分配重視','中道','市場寄り','資本主義的','自由放任']],
+['外交','世界','国家','外国や外国人とどう付き合うかについての考え方です。','国どうしの協力が大事だと考えます。移民の受け入れに賛成します。','自国の利益が大事だと考えます。防衛力の強化に賛成します。','防衛、移民、難民、関税、海外援助',['世界市民的','国際主義','協調的','均衡','愛国的','国家主義的','自国至上']],
+['統治','自由','権威','国が個人に対してどれだけ強い力を持つべきかについての考え方です。','個人の権利が大事だと考えます。国による監視や規制に反対します。','強い政府が必要だと考えます。治安や秩序を重視します。','言論の自由、監視、死刑、デモ、兵役',['無政府的','徹底した自由主義','自由主義的','中庸','統制寄り','権威主義的','全体主義的']],
+['社会','進歩','伝統','慣習や家族のあり方を変えるべきかについての考え方です。','古い慣習は変えるべきだと考えます。多様な生き方に賛成します。','昔からの価値観が大事だと考えます。家族や道徳を重視します。','同性婚、ジェンダー、家族、学校、宗教',['革命的','急進的','進歩的','中立','伝統的','強く伝統的','復古的']],
+['技術','加速','慎重','新しい技術をどれくらい早く取り入れるかについての考え方です。','AIなどの新しい技術を、どんどん使うべきだと考えます。','新しい技術は、安全を確かめてから使うべきだと考えます。','AI、自動化、遺伝子編集、原子力、SNS',['加速主義','技術楽観','技術推進','均衡','慎重','技術懐疑','技術拒否']],
+['環境','保全','成長','自然と経済がぶつかったとき、どちらを優先するかについての考え方です。','経済よりも環境を守ることが大事だと考えます。','環境よりも経済や開発が大事だと考えます。','気候変動、エネルギー、開発、消費、畜産',['環境至上','環境最優先','環境重視','両立','成長重視','成長最優先','開発至上']],
+['決め方','民意','専門','政治の決定を誰がするべきかについての考え方です。','大事なことは国民が直接決めるべきだと考えます。','政治は専門家や議会に任せるべきだと考えます。','国民投票、エリート、裁判所、マスコミ、制度への信頼',['直接民主制','大衆主義的','民意重視','均衡','専門知重視','専門家統治寄り','賢人統治']]],
+note:'ベーシックインカムと呼ばれる制度です。',
+q:`
+富裕層への税金を増やして、貧しい人を支援するべきだ。
+市場が自由なほど、人々も自由になる。
+電気、水道、鉄道は国や自治体が運営するべきだ。
+努力や才能によって収入に大きな差がつくのは仕方がない。
+医療費は全員ほぼ無料にするべきだ。
+福祉を減らしてでも、税金や保険料を下げるべきだ。
+国は全員に毎月一定の生活費を配るべきだ。
+親の財産を子どもが相続するのは正当なことだ。
+政府よりも大企業の力のほうが怖い。
+国の借金を増やしてまで福祉や景気対策をする必要はない。
+物価が急に上がったら、政府が値段の上限を決めるべきだ。
+会社が社員を解雇しやすくなれば、経済は良くなる。
+社員も会社の経営方針を決める権利を持つべきだ。
+公共サービスは民営化したほうが質が良くなる。
+個人が持てる財産には上限を設けるべきだ。
+貧しい人の支援は、税金ではなく家族や寄付が担うべきだ。
+自国に不利でも、国際機関の決定には従うべきだ。
+食料やエネルギーは、高くついても自国で作るべきだ。
+将来は世界を一つの政府にまとめるべきだ。
+国を守るためなら先制攻撃も許される。
+国の力を強めるより、他国との平和な関係を大事にするべきだ。
+政府は外国人より自国民を優先するべきだ。
+外国人労働者をもっと受け入れるべきだ。
+国内の産業を守るために、輸入品の関税を上げるべきだ。
+自国が苦しいときでも、貧しい国への援助は続けるべきだ。
+他国に批判されても、国益になる政策は進めるべきだ。
+難民をもっと受け入れるべきだ。
+周りの国が軍備を増やしたら、自国も増やすべきだ。
+防衛費を減らして、外交や国際協力にお金を回すべきだ。
+外国人や外国企業による土地の購入は制限するべきだ。
+自国民も外国人も、同じように助けるべきだ。
+国民は自分の国に誇りを持つべきだ。
+どんなときでも、政府を批判する自由は守られるべきだ。
+犯罪やテロを防ぐためなら、政府が個人の通信を調べてもいい。
+どんな犯罪でも死刑にするべきではない。
+犯罪への刑罰はもっと重くするべきだ。
+安楽死を法律で認めるべきだ。
+非常事態のときは、政府が個人の権利を制限してもいい。
+薬物やギャンブルは個人の自由に任せるべきだ。
+国には、反対を押し切ってでも物事を決める強い指導者が必要だ。
+デマであっても、政府がネットの投稿を消させるべきではない。
+政府は国民の収入や健康の情報をまとめて管理したほうがいい。
+国民に兵役を義務づけるべきではない。
+社会を混乱させるデモは禁止してもいい。
+おかしな法律には従わなくてもいい。
+子どものSNS利用は法律で制限するべきだ。
+ネットを匿名で使う権利は守られるべきだ。
+差別的な発言は法律で罰するべきだ。
+同性婚を法律で認めるべきだ。
+伝統的な祭りや行事は、税金を使ってでも残すべきだ。
+議員や管理職の一定数を女性にするよう、法律で義務づけるべきだ。
+学校では礼儀や年上への敬意をもっと教えるべきだ。
+合理的な理由のない伝統はなくすべきだ。
+個人の自由よりも家族のまとまりを大事にするべきだ。
+「男らしさ」や「女らしさ」は社会が作ったものだ。
+子どもが小さいうちは、母親が家にいるほうがいい。
+結婚していないカップルにも、夫婦と同じ権利を認めるべきだ。
+最近の社会は、差別やジェンダーの問題に敏感すぎる。
+手術を受けなくても、法律上の性別を変えられるようにするべきだ。
+今よりも昔の社会のほうが良かった。
+移民は自分たちの文化を守ったまま暮らしていい。
+法律は宗教や昔からの道徳に沿って作るべきだ。
+学校では自国が過去に犯した過ちをもっと教えるべきだ。
+社会はあまり急に変えないほうがいい。
+多少の危険があっても、AIの開発は急ぐべきだ。
+人間より賢いAIの開発は、安全が確認できるまで禁止するべきだ。
+AIで仕事を失う人がいても、自動化は進めるべきだ。
+AIの学習に作品を使うときは、作者の許可を取るべきだ。
+病気を防ぐためなら、生まれる前の子どもの遺伝子を編集してもいい。
+裁判の判決や採用の合否をAIに決めさせてはいけない。
+社会問題のほとんどは技術の進歩で解決できる。
+スマホやSNSのせいで社会は悪くなった。
+原子力発電をもっと活用するべきだ。
+効率が悪くても、現金や対面の窓口は残すべきだ。
+新しい技術の規制は、問題が起きてから考えればいい。
+AIが自分の判断で攻撃する兵器は禁止するべきだ。
+経済成長よりも環境保護を優先するべきだ。
+地域の仕事が増えるなら、自然を壊す開発も仕方がない。
+電気代やガソリン代が上がっても、二酸化炭素の排出に税金をかけるべきだ。
+大国が温室効果ガスを減らさないなら、自国も減らす必要はない。
+環境のために、肉を食べる量や飛行機に乗る回数を減らすべきだ。
+環境問題は大げさに語られている。
+気候変動は人類にとって最大級の危機だ。
+発電は、環境への影響よりも電気代の安さを優先するべきだ。
+肉や卵が値上がりしても、家畜を苦しめる飼い方は禁止するべきだ。
+経済が豊かになれば、環境問題は自然に解決する。
+将来の世代のために、今の生活水準を下げるべきだ。
+環境に関する規制は厳しすぎる。
+重要な政策は国民投票で決めるべきだ。
+ほとんどの有権者は政治のことをよくわかっていない。
+今の政治は一部のエリートのために動いている。
+金利や感染症対策は、政治家ではなく専門家が決めるべきだ。
+専門家と国民の意見が分かれたら、国民の意見に従うべきだ。
+国民に嫌われても、必要な政策は実行するべきだ。
+政治家には専門知識よりも庶民感覚が必要だ。
+選挙に立候補する人には、知識を確かめる試験を受けさせるべきだ。
+選挙で選ばれた政府の決定を、裁判所が取り消すべきではない。
+政治家は反対派とも妥協するべきだ。
+新聞やテレビよりも、個人の発信のほうが信用できる。
+議会や役所はだいたい信用できる。`,
+id:`
+無政府共産主義|国家も私有財産もなくして、必要なものをみんなで分け合う社会を目指します。|無政府共産主義
+無政府組合主義|国家をなくして、労働組合が会社や産業を運営する社会を目指します。|アナルコサンディカリスム
+トロツキズム|一つの国だけでは社会主義は成功しないと考え、世界規模の革命を目指します。|トロツキズム
+マルクス主義|歴史を階級の対立として考え、工場や土地をみんなで所有する社会を目指します。|マルクス主義
+レーニン主義|少数の訓練された党が革命を起こし、国を指導するべきだと考えます。|レーニン主義
+スターリン主義・毛沢東主義|強力な党と国家が経済も社会も管理して、自分の国で社会主義を実現しようとします。|スターリニズム;毛沢東思想
+国家主導の社会主義|国が主な産業を所有して、国民に富を分配します。|国家社会主義
+リバタリアン社会主義|経済の平等を求めますが、強い国家には反対します。|リバタリアン社会主義
+民主社会主義|選挙と議会を通じて、資本主義を社会主義に近づけようとします。|民主社会主義
+エコ社会主義|環境問題の原因は資本主義にあると考え、社会主義で解決しようとします。|
+脱成長|経済成長を目指すのをやめて、消費を減らすべきだと考えます。|反成長
+エコ無政府主義|国家にも工業化にも反対し、自然の中の小さな共同体で暮らすことを理想とします。|グリーンアナキズム
+緑の政治|環境保護を中心に、平和や市民参加も重視します。|緑の政治
+進歩主義|差別や格差をなくすために、社会の仕組みを積極的に変えようとします。|進歩主義 (政治)
+社会民主主義|市場経済は続けながら、高めの税金と手厚い福祉で格差を小さくします。|社会民主主義
+社会自由主義|個人の自由を大事にします。そのために教育や福祉も必要だと考えます。|社会自由主義
+自由主義|個人の権利と法の支配、自由な経済を大事にします。|自由主義
+リベラル国際主義|国際機関や自由貿易を通じて、国どうしの協力を広げようとします。|リベラル・インターナショナリズム
+世界連邦主義|戦争や環境問題を解決するために、世界全体の政府を作ろうとします。|世界連邦
+平和主義|軍事力に反対し、争いは話し合いで解決するべきだと考えます。|平和主義
+供給重視の進歩主義|規制を減らして住宅や電力を増やし、暮らしを良くしようとします。「アバンダンス」とも呼ばれます。|
+エコモダニズム|原子力などの新しい技術を使えば、経済成長と環境保護は両立できると考えます。|
+テクノクラシー|政治家ではなく、専門家がデータをもとに国を運営するべきだと考えます。|テクノクラート
+デジタル民主主義|ネットやAIを使って、もっと多くの人が政治に参加できるようにします。|E-デモクラシー
+中道|どちらかに偏らず、問題ごとに現実的な答えを選びます。|中道 (政治)
+左派ポピュリズム|富裕層や大企業を批判し、庶民のための政治を求めます。|左派ポピュリズム
+左派ナショナリズム|外国の影響を減らして国の自立を守り、国民の間の格差も小さくしようとします。|左翼ナショナリズム
+福祉ナショナリズム|手厚い福祉に賛成しますが、対象は自国民を優先するべきだと考えます。|
+経済ナショナリズム|関税や補助金を使って、国内の産業と雇用を守ろうとします。|経済ナショナリズム
+共同体主義|個人の自由だけでなく、地域や家族への責任も大事だと考えます。|共同体主義
+分配主義|大企業や国家に財産を集めず、多くの家族や小さな店が持つべきだと考えます。|
+農本主義|農業と農村の暮らしを大事にし、都市化や工業化に反対します。|農本主義
+宗教社会主義|宗教の教えをもとに、貧しい人を助ける平等な社会を目指します。|宗教社会主義
+キリスト教民主主義|キリスト教の価値観をもとに、福祉と国際協力も重視します。ヨーロッパに多い中道右派の思想です。|キリスト教民主主義
+福祉国家保守主義|伝統や秩序を守りながら、国が経済や福祉にも積極的に関わります。|
+環境保守主義|自然や景色も、守るべき伝統の一つだと考えます。|緑の保守主義
+ポストリベラル保守|個人主義と自由市場の両方を批判し、家族や地域のつながりを取り戻そうとします。|ポストリベラリズム
+穏健保守主義|今ある制度を大事にして、必要なところだけ少しずつ変えます。|中道右派
+保守主義|伝統と秩序、小さな政府を大事にします。急な改革には反対します。|保守主義
+国民保守主義|国の主権と伝統文化を守り、移民を厳しく管理しようとします。|国民保守主義
+右派ポピュリズム|エリートやマスコミを批判し、自国民の利益を最優先にします。|右派ポピュリズム
+新保守主義|強い軍事力と自由市場を支持し、自国の価値観を世界に広めようとします。|新保守主義 (アメリカ合衆国)
+新自由主義|規制緩和、民営化、自由貿易で経済を成長させようとします。|新自由主義
+古典的自由主義|政府の役割を小さくして、個人の自由と自由な取引を守ります。|古典的自由主義
+リバタリアニズム|他人に迷惑をかけない限り、政府は経済にも生活にも口を出すべきではないと考えます。|リバタリアニズム
+保守的リバタリアニズム|小さな政府と伝統的な価値観を支持し、海外の問題に関わることに反対します。|リバタリアン保守主義
+技術リバタリアニズム|技術者や起業家が社会を良くすると考え、規制をできるだけ減らそうとします。|テクノ・リバタリアニズム
+加速主義|AIなどの技術をできるだけ速く進歩させることを最優先にします。|効果的加速主義
+無政府資本主義|国家をなくして、警察や裁判も民間の会社に任せようとします。|無政府資本主義
+個人主義的無政府主義|国家にも社会の常識にも縛られず、個人が自由に生きることを最優先にします。|個人主義的無政府主義
+開発独裁|経済発展を急ぐために、政治的な自由を制限します。|開発独裁
+国家資本主義|市場経済を使いますが、重要な産業や企業は国が動かします。|国家資本主義
+新反動主義|民主主義に反対し、少数の有能な人が会社のように国を経営するべきだと考えます。|暗黒啓蒙
+宗教原理主義|宗教の教えを厳格に守り、法律や社会もそれに合わせようとします。|原理主義
+復古主義|近代以降の変化に反対し、昔の社会に戻そうとします。|反動
+ファシズム|国家や民族を個人よりも上に置き、反対する人を力で抑えます。|ファシズム`};
+</script>
+<script>
+LANG.en={name:'English',
+ui:{title:'14values (new 8values, unofficial)',lead:'Answer 100 statements and see where you stand on seven political axes. It builds on {8v} and adds recent topics such as AI and the environment.',start:'Start the test',restart:'Start over',resume:'Continue ({c} of {n} answered)',last:'See my last result',time:'Takes 10 to 15 minutes. You can stop and pick up again later in the same browser.',hint:'Tap an icon to read what each side means.',
+diffH:'What is different from 8values',diff:['We kept the four original axes (economy, diplomacy, government, society) and added three: technology, environment and decision-making. The original four have 64 statements and the new three have 36.','8values counts environmental protection as part of “progress”. Here it has its own axis, so conservatives who care about the environment are easier to place.','On every axis, the same number of statements lean each way.','Topics that are hard to answer in some countries, such as gun ownership or the EU, are left out. No statement is about one country’s system or parties.'],
+scoreH:'How scoring works',score:['The method is the same as 8values. Each statement carries points. “Strongly agree” counts 1 times, “agree” 0.5, “neutral” 0, “disagree” −0.5 and “strongly disagree” −1. The total divided by the maximum gives the percentage.','The closest ideologies are the ones whose numbers on the seven axes are nearest to yours. The three new axes count a little less. Because results tend to gather near 50%, your distance from the centre is multiplied by 1.35 for this comparison. The numbers for each ideology are estimates made for this test. They have no academic basis.'],
+credH:'Credits and license',cred:'Some of the statements, the scoring method and the result page are based on 8values (MIT License). This is not the official 8values site.',
+allH:'All 56 ideologies',qnum:'{a} of {n}',quit:'Save and exit',back:'Back',fwd:'Next',see:'See result',ans:['Strongly agree','Agree','Neutral or unsure','Disagree','Strongly disagree'],prev:'your answer',keys:'You can also press 1 to 5. The left arrow goes back.',
+mine:'Your closest ideology',shared:'Closest ideology for this result',nearH:'Closest ideologies',nearNote:'The ideology match is a rough guide. The seven axes above are more accurate.',close:'Match',far:'The furthest from you is {x}.',saveH:'Save your result',tall:'Portrait',wide:'Landscape',share:'Share image',save:'Save image',copy:'Copy as text',again:'Take it again',top:'Back to start',log:'See my answers',wiki:'Wikipedia',wikiEn:'Wikipedia (in English)',copied:'Copied.',copyFail:'Could not copy. Long-press or right-click the image above to save it.',saved:'Image saved.',saveFail:'Could not save. You can also long-press or right-click the image.',closeBtn:'Close',topics:'Topics',scale:'Result labels',you:'You',next:'Next closest: ',alt:'Image of the results on all seven axes',sep:', '},
+ax:[
+['Economy','Equality','Markets','How wealth should be shared.','The gap between rich and poor should be smaller. Supports taxes and welfare.','Free competition matters most. Supports tax cuts and privatisation.','taxes, welfare, health care, prices, inheritance',['Communist','Socialist','Redistributive','Centrist','Market-leaning','Capitalist','Laissez-faire']],
+['Diplomacy','World','Nation','How a country should deal with other countries and with foreigners.','Cooperation between countries matters most. Welcomes immigration.','The national interest matters most. Supports a stronger defence.','defence, immigration, refugees, tariffs, foreign aid',['Cosmopolitan','Internationalist','Cooperative','Balanced','Patriotic','Nationalist','Nation first']],
+['Government','Liberty','Authority','How much power the state should have over people.','Individual rights matter most. Opposes state surveillance and control.','A strong government is needed. Values safety and order.','free speech, surveillance, death penalty, protests, conscription',['Anarchist','Libertarian','Liberal','Moderate','Statist','Authoritarian','Totalitarian']],
+['Society','Progress','Tradition','Whether customs and family life should change.','Old customs should change. Supports different ways of living.','Long-held values matter most. Values family and morality.','same-sex marriage, gender, family, schools, religion',['Revolutionary','Very progressive','Progressive','Neutral','Traditional','Very traditional','Reactionary']],
+['Technology','Innovation','Caution','How fast new technology should be adopted.','New technology such as AI should be used as much as possible.','New technology should be proven safe before it is used.','AI, automation, gene editing, nuclear power, social media',['Accelerationist','Techno-optimist','Pro-technology','Balanced','Cautious','Tech-sceptic','Anti-technology']],
+['Environment','Ecology','Growth','Which comes first when nature and the economy conflict.','Protecting the environment matters more than the economy.','The economy and development matter more than the environment.','climate change, energy, development, consumption, livestock',['Deep ecologist','Environment first','Green-leaning','Balanced','Growth-leaning','Growth first','Development above all']],
+['Decisions','People','Experts','Who should make political decisions.','The public should decide important matters directly.','Politics should be left to experts and parliament.','referendums, elites, courts, the media, trust in institutions',['Direct democrat','Populist','People-leaning','Balanced','Expert-leaning','Technocratic','Rule by the wise']]],
+note:'This is known as a universal basic income.',
+q:`
+Taxes on the rich should be raised to support the poor.
+The freer the market, the freer the people.
+Electricity, water and railways should be run by the public sector.
+It is fine for talent and effort to lead to very different incomes.
+Health care should be nearly free for everyone.
+Taxes and social contributions should be cut, even if it means less welfare.
+The state should give everyone a fixed amount of money every month to live on.
+It is fair for children to inherit their parents’ wealth.
+The power of big companies worries me more than the power of government.
+Welfare and economic stimulus are not worth going further into public debt.
+When prices jump suddenly, the government should cap them.
+The economy would improve if it were easier for companies to fire people.
+Employees should have a say in how their company is run.
+Public services get better when they are privatised.
+There should be a limit on how much wealth one person can own.
+Helping the poor should be the job of families and charities, not taxpayers.
+A country should follow the decisions of international organisations even when they go against its interests.
+Food and energy should be produced at home even if that costs more.
+In the future, the world should be united under one government.
+A first strike is acceptable if it protects the country.
+Peaceful relations with other countries matter more than national strength.
+The government should put its own citizens before foreigners.
+The country should accept more foreign workers.
+Tariffs should be raised to protect domestic industry.
+Aid to poor countries should continue even when times are hard at home.
+A policy that serves the national interest should go ahead even if other countries object.
+The country should accept more refugees.
+If neighbouring countries build up their armed forces, ours should too.
+Defence spending should be cut and the money used for diplomacy and international cooperation.
+Land purchases by foreigners and foreign companies should be restricted.
+Citizens and foreigners should be helped equally.
+People should be proud of their country.
+The freedom to criticise the government should be protected at all times.
+The government may monitor private communications to prevent crime and terrorism.
+No crime should be punished with death.
+Punishments for crime should be harsher.
+Euthanasia should be legal.
+In an emergency, the government may restrict individual rights.
+Drug use and gambling should be left to personal choice.
+A country needs a strong leader who pushes decisions through despite opposition.
+The government should not make people delete posts, even if they are false.
+The government should keep citizens’ income and health data in one place.
+Military service should not be compulsory.
+Protests that disrupt society may be banned.
+It is acceptable to disobey a law that is wrong.
+Children’s use of social media should be restricted by law.
+The right to use the internet anonymously should be protected.
+Discriminatory speech should be punished by law.
+Same-sex marriage should be legal.
+Traditional festivals and events should be preserved, even with public money.
+The law should require a certain share of women among politicians and managers.
+Schools should teach more about manners and respect for elders.
+Traditions with no rational purpose should be dropped.
+Family unity matters more than individual freedom.
+“Masculinity” and “femininity” are created by society.
+While children are small, it is better for the mother to stay at home.
+Unmarried couples should have the same rights as married couples.
+Society has become too sensitive about discrimination and gender.
+People should be able to change their legal gender without surgery.
+Society was better in the past.
+Immigrants may keep living by their own culture.
+Laws should follow religion or long-standing morality.
+Schools should teach more about the wrongs our country committed in the past.
+Society should not be changed too quickly.
+AI development should move fast, even if there is some risk.
+Developing AI smarter than humans should be banned until it is proven safe.
+Automation should go ahead even if some people lose their jobs to AI.
+Using creative works to train AI should require the creator’s permission.
+Editing the genes of unborn children is acceptable if it prevents disease.
+AI should not decide court rulings or who gets hired.
+Most social problems can be solved by better technology.
+Smartphones and social media have made society worse.
+Nuclear power should be used more.
+Cash and face-to-face counters should be kept, even if they are inefficient.
+Rules for new technology can wait until problems appear.
+Weapons in which AI decides on its own to attack should be banned.
+Protecting the environment should come before economic growth.
+Damaging nature is acceptable if it brings local jobs.
+Carbon emissions should be taxed, even if electricity and fuel cost more.
+If the major powers do not cut greenhouse gases, our country does not need to either.
+For the environment, people should eat less meat and fly less.
+Environmental problems are exaggerated.
+Climate change is one of the greatest threats to humanity.
+When generating electricity, low prices should come before environmental impact.
+Cruel livestock farming should be banned, even if meat and eggs cost more.
+Environmental problems will solve themselves as countries get richer.
+We should lower our standard of living today for the sake of future generations.
+Environmental regulations are too strict.
+Important policies should be decided by referendum.
+Most voters do not understand politics well.
+Politics today serves a small elite.
+Interest rates and epidemic control should be decided by experts, not politicians.
+When experts and the public disagree, the public’s view should be followed.
+Necessary policies should be carried out even if they are unpopular.
+Politicians need common sense more than expert knowledge.
+People who run for office should have to pass a knowledge test.
+Courts should not overturn the decisions of an elected government.
+Politicians should compromise even with their opponents.
+I trust what individuals post more than newspapers and television.
+Parliament and government offices can mostly be trusted.`,
+id:`
+Anarcho-communism|Wants to abolish the state and private property and share everything according to need.|Anarchist communism
+Anarcho-syndicalism|Wants to abolish the state and have trade unions run companies and industries.|Anarcho-syndicalism
+Trotskyism|Believes socialism cannot succeed in one country alone and calls for world revolution.|Trotskyism
+Marxism|Sees history as a struggle between classes and wants factories and land to be owned in common.|Marxism
+Leninism|Believes a small, trained party should lead the revolution and guide the country.|Leninism
+Stalinism and Maoism|A powerful party and state control the economy and society to build socialism in one country.|Stalinism;Maoism
+State socialism|The state owns the main industries and shares out the wealth.|State socialism
+Libertarian socialism|Wants economic equality but opposes a strong state.|Libertarian socialism
+Democratic socialism|Wants to move from capitalism toward socialism through elections and parliament.|Democratic socialism
+Eco-socialism|Blames capitalism for the environmental crisis and looks to socialism for the answer.|Eco-socialism
+Degrowth|Believes we should stop chasing economic growth and consume less.|Degrowth
+Green anarchism|Opposes both the state and industrial society. Its ideal is small communities living with nature.|Green anarchism
+Green politics|Puts the environment first and also values peace and citizen participation.|Green politics
+Progressivism|Wants to change society actively to end discrimination and inequality.|Progressivism
+Social democracy|Keeps the market economy but reduces inequality with higher taxes and generous welfare.|Social democracy
+Social liberalism|Values individual freedom and sees education and welfare as necessary for it.|Social liberalism
+Liberalism|Values individual rights, the rule of law and an open economy.|Liberalism
+Liberal internationalism|Wants countries to cooperate more through international organisations and free trade.|Liberal internationalism
+World federalism|Wants a world government to deal with war and global problems.|World federalism
+Pacifism|Opposes military force and believes disputes should be settled by talking.|Pacifism
+Supply-side progressivism|Wants fewer rules so that more housing and energy can be built. Also called “abundance”.|Supply-side progressivism
+Ecomodernism|Believes technology such as nuclear power allows both economic growth and a protected environment.|Ecomodernism
+Technocracy|Believes experts, not politicians, should run the country using data.|Technocracy
+Digital democracy|Wants to use the internet and AI so that more people can take part in politics.|E-democracy
+Centrism|Avoids both extremes and picks practical answers issue by issue.|Centrism
+Left-wing populism|Criticises the rich and big business and wants politics for ordinary people.|Left-wing populism
+Left-wing nationalism|Wants national independence from foreign influence and more equality among citizens.|Left-wing nationalism
+Welfare nationalism|Supports generous welfare but believes citizens should come first.|Welfare chauvinism
+Economic nationalism|Uses tariffs and subsidies to protect domestic industry and jobs.|Economic nationalism
+Communitarianism|Believes duties to family and community matter as well as individual freedom.|Communitarianism
+Distributism|Believes property should be spread among many families and small shops, not held by big business or the state.|Distributism
+Agrarianism|Values farming and rural life and opposes urbanisation and industrialisation.|Agrarianism
+Religious socialism|Wants an equal society that helps the poor, based on religious teaching.|Religious socialism
+Christian democracy|Builds on Christian values and also supports welfare and international cooperation. A centre-right tradition common in Europe.|Christian democracy
+Welfare conservatism|Protects tradition and order while the state plays an active part in the economy and welfare.|Paternalistic conservatism
+Green conservatism|Sees nature and the landscape as part of the heritage to be protected.|Green conservatism
+Postliberal conservatism|Criticises both individualism and the free market and wants to restore family and community ties.|Postliberalism
+Moderate conservatism|Values existing institutions and changes only what is needed, little by little.|Centre-right politics
+Conservatism|Values tradition, order and small government. Opposes sudden reform.|Conservatism
+National conservatism|Wants to protect national sovereignty and traditional culture and to control immigration strictly.|National conservatism
+Right-wing populism|Criticises elites and the media and puts the nation’s own people first.|Right-wing populism
+Neoconservatism|Supports a strong military and free markets and wants to spread its country’s values abroad.|Neoconservatism
+Neoliberalism|Wants growth through deregulation, privatisation and free trade.|Neoliberalism
+Classical liberalism|Limits the role of government to protect individual freedom and free trade.|Classical liberalism
+Libertarianism|Believes government should stay out of the economy and private life as long as nobody is harmed.|Libertarianism
+Conservative libertarianism|Supports small government and traditional values and opposes involvement abroad.|Libertarian conservatism
+Techno-libertarianism|Believes engineers and entrepreneurs improve society and wants as few rules as possible.|Technolibertarianism
+Accelerationism|Puts the fastest possible progress in AI and other technology above everything else.|Effective accelerationism
+Anarcho-capitalism|Wants to abolish the state and leave even police and courts to private companies.|Anarcho-capitalism
+Individualist anarchism|Puts living freely, bound by neither the state nor social convention, above everything else.|Individualist anarchism
+Developmental dictatorship|Restricts political freedom in order to speed up economic development.|Developmental state
+State capitalism|Uses markets, but the state directs important industries and companies.|State capitalism
+Neoreaction|Opposes democracy and believes a few capable people should run the country like a company.|Dark Enlightenment
+Religious fundamentalism|Follows religious teaching strictly and wants law and society to do the same.|Fundamentalism
+Reactionism|Opposes modern changes and wants to return to the society of the past.|Reactionary
+Fascism|Places the state or the nation above the individual and crushes opposition by force.|Fascism`};
+</script>
+<script>
+LANG.es={name:'Español',
+ui:{title:'14values (nuevo 8values, no oficial)',lead:'Responde a 100 afirmaciones y descubre tu posición en siete ejes políticos. Se basa en {8v} y añade temas recientes como la IA y el medio ambiente.',start:'Empezar el test',restart:'Empezar de nuevo',resume:'Continuar ({c} de {n} respondidas)',last:'Ver mi último resultado',time:'Dura entre 10 y 15 minutos. Puedes parar y seguir más tarde en el mismo navegador.',hint:'Toca un icono para leer qué significa cada lado.',
+diffH:'Diferencias con 8values',diff:['Mantenemos los cuatro ejes originales (economía, diplomacia, gobierno y sociedad) y añadimos tres: tecnología, medio ambiente y decisiones. Los cuatro originales tienen 64 afirmaciones y los tres nuevos, 36.','En 8values, proteger el medio ambiente cuenta como «progreso». Aquí tiene su propio eje, así que es más fácil situar a los conservadores que se preocupan por la naturaleza.','En cada eje hay el mismo número de afirmaciones hacia cada lado.','Quitamos temas difíciles de responder en algunos países, como las armas o la UE. Ninguna afirmación trata del sistema o los partidos de un solo país.'],
+scoreH:'Cómo se puntúa',score:['El método es el mismo que en 8values. Cada afirmación tiene unos puntos. «Muy de acuerdo» cuenta 1 vez, «de acuerdo» 0,5, «neutral» 0, «en desacuerdo» −0,5 y «muy en desacuerdo» −1. El total dividido entre el máximo da el porcentaje.','Las ideologías más cercanas son las que tienen números más parecidos a los tuyos en los siete ejes. Los tres ejes nuevos pesan un poco menos. Como los resultados suelen quedar cerca del 50 %, para comparar se multiplica por 1,35 tu distancia al centro. Los números de cada ideología son estimaciones hechas para este test, sin base académica.'],
+credH:'Créditos y licencia',cred:'Parte de las afirmaciones, el método de puntuación y la página de resultados se basan en 8values (licencia MIT). Este no es el sitio oficial de 8values.',
+allH:'Las 56 ideologías',qnum:'{a} de {n}',quit:'Guardar y salir',back:'Anterior',fwd:'Siguiente',see:'Ver resultado',ans:['Muy de acuerdo','De acuerdo','Neutral o no sé','En desacuerdo','Muy en desacuerdo'],prev:'tu respuesta',keys:'También puedes pulsar del 1 al 5. La flecha izquierda vuelve atrás.',
+mine:'Tu ideología más cercana',shared:'Ideología más cercana a este resultado',nearH:'Ideologías más cercanas',nearNote:'La ideología es orientativa. Los siete ejes de arriba son más precisos.',close:'Afinidad',far:'La más lejana es {x}.',saveH:'Guarda tu resultado',tall:'Vertical',wide:'Horizontal',share:'Compartir imagen',save:'Guardar imagen',copy:'Copiar como texto',again:'Repetir el test',top:'Volver al inicio',log:'Ver mis respuestas',wiki:'Wikipedia',wikiEn:'Wikipedia (en inglés)',copied:'Copiado.',copyFail:'No se pudo copiar. Mantén pulsada la imagen o haz clic derecho para guardarla.',saved:'Imagen guardada.',saveFail:'No se pudo guardar. También puedes mantener pulsada la imagen o hacer clic derecho.',closeBtn:'Cerrar',topics:'Temas',scale:'Niveles del resultado',you:'Tú',next:'Siguientes: ',alt:'Imagen con los resultados de los siete ejes',sep:', '},
+ax:[
+['Economía','Igualdad','Mercado','Cómo debe repartirse la riqueza.','Hay que reducir la desigualdad. Apoya los impuestos y las ayudas sociales.','Lo más importante es la libre competencia. Apoya bajar impuestos y privatizar.','impuestos, ayudas, sanidad, precios, herencias',['Comunista','Socialista','Redistributivo','Centrista','Promercado','Capitalista','Laissez faire']],
+['Diplomacia','Mundo','Nación','Cómo debe tratar un país a otros países y a los extranjeros.','Lo más importante es la cooperación entre países. Acepta la inmigración.','Lo más importante es el interés nacional. Apoya una defensa más fuerte.','defensa, inmigración, refugiados, aranceles, ayuda exterior',['Cosmopolita','Internacionalista','Cooperativo','Equilibrado','Patriótico','Nacionalista','La nación primero']],
+['Gobierno','Libertad','Autoridad','Cuánto poder debe tener el Estado sobre las personas.','Lo más importante son los derechos individuales. Rechaza la vigilancia y el control.','Hace falta un gobierno fuerte. Valora la seguridad y el orden.','libertad de expresión, vigilancia, pena de muerte, protestas, servicio militar',['Anarquista','Libertario','Liberal','Moderado','Estatista','Autoritario','Totalitario']],
+['Sociedad','Progreso','Tradición','Si deben cambiar las costumbres y la vida familiar.','Hay que cambiar las viejas costumbres. Apoya distintas formas de vida.','Lo más importante son los valores de siempre. Valora la familia y la moral.','matrimonio igualitario, género, familia, escuela, religión',['Revolucionario','Muy progresista','Progresista','Neutral','Tradicional','Muy tradicional','Reaccionario']],
+['Tecnología','Innovación','Cautela','A qué ritmo adoptar las nuevas tecnologías.','Hay que usar al máximo las nuevas tecnologías, como la IA.','Hay que comprobar que son seguras antes de usarlas.','IA, automatización, edición genética, energía nuclear, redes sociales',['Aceleracionista','Tecnooptimista','Protecnología','Equilibrado','Cauto','Tecnoescéptico','Antitecnología']],
+['Ambiente','Ecología','Desarrollo','Qué va primero cuando chocan la naturaleza y la economía.','Proteger el medio ambiente importa más que la economía.','La economía y el desarrollo importan más que el medio ambiente.','cambio climático, energía, construcción, consumo, ganadería',['Ecologista profundo','El ambiente primero','Afín a la ecología','Equilibrado','Afín al crecimiento','El crecimiento primero','Desarrollo ante todo']],
+['Decisiones','Pueblo','Expertos','Quién debe tomar las decisiones políticas.','La ciudadanía debe decidir directamente lo importante.','La política debe quedar en manos de expertos y del parlamento.','referendos, élites, tribunales, medios, confianza en las instituciones',['Democracia directa','Populista','Afín al pueblo','Equilibrado','Afín a los expertos','Tecnocrático','Gobierno de sabios']]],
+note:'Se conoce como renta básica universal.',
+q:`
+Hay que subir los impuestos a los ricos para ayudar a los pobres.
+Cuanto más libre es el mercado, más libres son las personas.
+La electricidad, el agua y los trenes deberían ser gestionados por el sector público.
+Es normal que el talento y el esfuerzo den lugar a ingresos muy distintos.
+La sanidad debería ser casi gratuita para todos.
+Hay que bajar los impuestos y las cotizaciones, aunque haya menos ayudas sociales.
+El Estado debería dar a todos una cantidad fija de dinero al mes para vivir.
+Es justo que los hijos hereden el patrimonio de sus padres.
+Me preocupa más el poder de las grandes empresas que el del gobierno.
+No vale la pena aumentar la deuda pública para pagar ayudas o estímulos económicos.
+Si los precios suben de golpe, el gobierno debería ponerles un tope.
+La economía mejoraría si fuera más fácil despedir a los empleados.
+Los empleados deberían participar en las decisiones de su empresa.
+Los servicios públicos mejoran cuando se privatizan.
+Debería haber un límite a la riqueza que puede tener una persona.
+Ayudar a los pobres es tarea de las familias y las donaciones, no de los impuestos.
+Un país debe cumplir las decisiones de los organismos internacionales aunque le perjudiquen.
+Hay que producir los alimentos y la energía en el propio país, aunque salga más caro.
+En el futuro, el mundo debería unirse bajo un solo gobierno.
+Un ataque preventivo es aceptable si sirve para proteger al país.
+La paz con otros países importa más que aumentar la fuerza nacional.
+El gobierno debe dar prioridad a sus ciudadanos frente a los extranjeros.
+El país debería aceptar a más trabajadores extranjeros.
+Hay que subir los aranceles para proteger la industria nacional.
+La ayuda a los países pobres debe continuar aunque el propio país pase dificultades.
+Una política que beneficia al país debe seguir adelante aunque otros países la critiquen.
+El país debería aceptar a más refugiados.
+Si los países vecinos se rearman, el nuestro también debería hacerlo.
+Hay que recortar el gasto en defensa y dedicarlo a la diplomacia y la cooperación.
+Hay que limitar la compra de tierras por extranjeros y empresas extranjeras.
+Hay que ayudar por igual a los ciudadanos y a los extranjeros.
+La gente debería estar orgullosa de su país.
+La libertad de criticar al gobierno debe protegerse en todo momento.
+El gobierno puede vigilar las comunicaciones privadas para evitar delitos y terrorismo.
+Ningún delito debería castigarse con la muerte.
+Las penas por los delitos deberían ser más duras.
+La eutanasia debería ser legal.
+En una emergencia, el gobierno puede limitar los derechos individuales.
+El consumo de drogas y el juego deben quedar a elección de cada persona.
+Un país necesita un líder fuerte que tome decisiones pese a la oposición.
+El gobierno no debería obligar a borrar publicaciones, aunque sean falsas.
+El gobierno debería reunir en un solo sistema los datos de ingresos y salud de los ciudadanos.
+El servicio militar no debería ser obligatorio.
+Se pueden prohibir las protestas que alteran la sociedad.
+Es aceptable desobedecer una ley equivocada.
+La ley debería limitar el uso de redes sociales por parte de los niños.
+Hay que proteger el derecho a usar internet de forma anónima.
+La ley debería castigar las expresiones discriminatorias.
+El matrimonio entre personas del mismo sexo debería ser legal.
+Hay que conservar las fiestas y actos tradicionales, aunque sea con dinero público.
+La ley debería exigir un porcentaje de mujeres entre los políticos y directivos.
+La escuela debería enseñar más modales y respeto a los mayores.
+Hay que abandonar las tradiciones que no tienen un motivo racional.
+La unidad de la familia importa más que la libertad individual.
+La «masculinidad» y la «feminidad» son creaciones de la sociedad.
+Mientras los hijos son pequeños, es mejor que la madre se quede en casa.
+Las parejas no casadas deberían tener los mismos derechos que las casadas.
+La sociedad se ha vuelto demasiado sensible con la discriminación y el género.
+Se debería poder cambiar el sexo legal sin necesidad de cirugía.
+La sociedad de antes era mejor que la de ahora.
+Los inmigrantes pueden seguir viviendo según su propia cultura.
+Las leyes deberían seguir la religión o la moral tradicional.
+La escuela debería enseñar más sobre los errores que cometió nuestro país en el pasado.
+Es mejor no cambiar la sociedad demasiado rápido.
+Hay que desarrollar la IA con rapidez, aunque haya cierto riesgo.
+Hay que prohibir el desarrollo de una IA más inteligente que los humanos hasta que se demuestre que es segura.
+La automatización debe seguir adelante aunque algunas personas pierdan su empleo por la IA.
+Para entrenar una IA con obras creativas debería hacer falta el permiso del autor.
+Es aceptable editar los genes de un bebé antes de nacer si así se evita una enfermedad.
+La IA no debe decidir sentencias judiciales ni contrataciones.
+La mayoría de los problemas sociales se pueden resolver con mejor tecnología.
+Los móviles y las redes sociales han empeorado la sociedad.
+Hay que usar más la energía nuclear.
+Hay que mantener el dinero en efectivo y la atención en persona, aunque sean poco eficientes.
+Las normas sobre nuevas tecnologías pueden esperar a que surjan los problemas.
+Hay que prohibir las armas en las que la IA decide atacar por su cuenta.
+Proteger el medio ambiente debe ir antes que el crecimiento económico.
+Es aceptable dañar la naturaleza si eso trae empleo a la zona.
+Hay que gravar las emisiones de carbono, aunque suban la luz y la gasolina.
+Si las grandes potencias no reducen los gases de efecto invernadero, nuestro país tampoco tiene que hacerlo.
+Por el medio ambiente, hay que comer menos carne y volar menos.
+Se exageran los problemas medioambientales.
+El cambio climático es una de las mayores amenazas para la humanidad.
+Al producir electricidad, el precio bajo debe ir antes que el impacto ambiental.
+Hay que prohibir la ganadería cruel, aunque suban la carne y los huevos.
+Los problemas ambientales se resolverán solos cuando los países sean más ricos.
+Debemos bajar nuestro nivel de vida actual por las generaciones futuras.
+Las normas medioambientales son demasiado estrictas.
+Las políticas importantes deberían decidirse en referéndum.
+La mayoría de los votantes no entiende bien la política.
+La política actual está al servicio de una pequeña élite.
+Los tipos de interés y el control de epidemias deben decidirlos los expertos, no los políticos.
+Cuando los expertos y la ciudadanía no coinciden, hay que seguir a la ciudadanía.
+Hay que aplicar las políticas necesarias aunque no gusten a la gente.
+A un político le hace más falta sentido común que conocimiento experto.
+Quien se presente a unas elecciones debería aprobar un examen de conocimientos.
+Los tribunales no deberían anular las decisiones de un gobierno elegido.
+Los políticos deben llegar a acuerdos incluso con sus rivales.
+Confío más en lo que publican los particulares que en los periódicos y la televisión.
+En general se puede confiar en el parlamento y en la administración.`,
+id:`
+Anarcocomunismo|Quiere abolir el Estado y la propiedad privada y compartirlo todo según las necesidades.|Anarcocomunismo
+Anarcosindicalismo|Quiere abolir el Estado y que los sindicatos dirijan las empresas y las industrias.|Anarcosindicalismo
+Trotskismo|Cree que el socialismo no puede triunfar en un solo país y busca la revolución mundial.|Trotskismo
+Marxismo|Ve la historia como una lucha de clases y quiere que las fábricas y la tierra sean de todos.|Marxismo
+Leninismo|Cree que un partido pequeño y preparado debe hacer la revolución y guiar al país.|Leninismo
+Estalinismo y maoísmo|Un partido y un Estado muy fuertes controlan la economía y la sociedad para construir el socialismo en un país.|Estalinismo;Maoísmo
+Socialismo de Estado|El Estado es dueño de las industrias principales y reparte la riqueza.|Socialismo de Estado
+Socialismo libertario|Quiere igualdad económica, pero rechaza un Estado fuerte.|Socialismo libertario
+Socialismo democrático|Quiere pasar del capitalismo al socialismo mediante elecciones y el parlamento.|Socialismo democrático
+Ecosocialismo|Culpa al capitalismo de la crisis ambiental y propone el socialismo como solución.|Ecosocialismo
+Decrecimiento|Cree que hay que dejar de buscar el crecimiento económico y consumir menos.|Decrecimiento
+Anarquismo verde|Rechaza el Estado y la sociedad industrial. Su ideal son pequeñas comunidades en la naturaleza.|Anarquismo y medio ambiente
+Política verde|Pone el medio ambiente en primer lugar y valora la paz y la participación ciudadana.|Política verde
+Progresismo|Quiere cambiar la sociedad de forma activa para acabar con la discriminación y la desigualdad.|Progresismo
+Socialdemocracia|Mantiene la economía de mercado, pero reduce la desigualdad con más impuestos y ayudas amplias.|Socialdemocracia
+Socioliberalismo|Valora la libertad individual y cree que para ella hacen falta educación y ayudas sociales.|Socioliberalismo
+Liberalismo|Valora los derechos individuales, el Estado de derecho y una economía abierta.|Liberalismo
+Internacionalismo liberal|Quiere más cooperación entre países mediante organismos internacionales y libre comercio.|Internacionalismo liberal
+Federalismo mundial|Quiere un gobierno mundial para afrontar las guerras y los problemas globales.|Federalismo mundial
+Pacifismo|Rechaza la fuerza militar y cree que los conflictos deben resolverse hablando.|Pacifismo
+Progresismo de la oferta|Quiere menos normas para construir más viviendas y energía. También se llama «abundancia».|
+Ecomodernismo|Cree que tecnologías como la nuclear permiten crecer y proteger el medio ambiente a la vez.|Ecomodernismo
+Tecnocracia|Cree que deben gobernar los expertos con datos, no los políticos.|Tecnocracia
+Democracia digital|Quiere usar internet y la IA para que más personas participen en la política.|Democracia digital
+Centrismo|Evita los extremos y elige soluciones prácticas para cada tema.|Centro político
+Populismo de izquierda|Critica a los ricos y a las grandes empresas y pide una política para la gente común.|Populismo de izquierda
+Nacionalismo de izquierda|Quiere un país independiente de la influencia extranjera y más igualdad entre sus ciudadanos.|Nacionalismo de izquierda
+Nacionalismo del bienestar|Apoya unas ayudas sociales amplias, pero con prioridad para los ciudadanos del país.|Chovinismo del bienestar
+Nacionalismo económico|Usa aranceles y subvenciones para proteger la industria y el empleo nacionales.|Nacionalismo económico
+Comunitarismo|Cree que los deberes con la familia y la comunidad importan tanto como la libertad individual.|Pensamiento comunitario
+Distributismo|Cree que la propiedad debe estar en manos de muchas familias y pequeños negocios, no de grandes empresas ni del Estado.|Distributismo
+Agrarismo|Valora la agricultura y la vida rural y rechaza la urbanización y la industrialización.|Agrarismo
+Socialismo religioso|Busca una sociedad igualitaria que ayude a los pobres, a partir de la enseñanza religiosa.|Socialismo religioso
+Democracia cristiana|Parte de valores cristianos y apoya el bienestar social y la cooperación internacional. Es una tradición de centroderecha común en Europa.|Democracia cristiana
+Conservadurismo social-estatal|Protege la tradición y el orden, con un Estado activo en la economía y las ayudas sociales.|Socialismo de derecha
+Conservadurismo verde|Ve la naturaleza y el paisaje como parte de la tradición que hay que proteger.|Conservadurismo verde
+Conservadurismo posliberal|Critica el individualismo y el libre mercado y quiere recuperar los lazos de familia y comunidad.|Posliberalismo
+Conservadurismo moderado|Valora las instituciones actuales y cambia poco a poco solo lo necesario.|Centroderecha política
+Conservadurismo|Valora la tradición, el orden y un gobierno pequeño. Rechaza las reformas bruscas.|Conservadurismo
+Nacionalconservadurismo|Quiere proteger la soberanía y la cultura tradicional y controlar la inmigración con firmeza.|Nacionalconservadurismo
+Populismo de derecha|Critica a las élites y a los medios y pone primero a la gente de su propio país.|Populismo de derecha
+Neoconservadurismo|Apoya un ejército fuerte y el libre mercado, y quiere difundir los valores de su país en el mundo.|Neoconservadurismo
+Neoliberalismo|Busca el crecimiento con desregulación, privatización y libre comercio.|Neoliberalismo
+Liberalismo clásico|Limita el papel del gobierno para proteger la libertad individual y el libre comercio.|Liberalismo clásico
+Libertarismo|Cree que el gobierno no debe intervenir en la economía ni en la vida privada si nadie sale dañado.|Libertarismo
+Libertarismo conservador|Apoya un gobierno pequeño y los valores tradicionales, y rechaza intervenir en el extranjero.|Conservadurismo libertario
+Tecnolibertarismo|Cree que los técnicos y emprendedores mejoran la sociedad y quiere las mínimas normas posibles.|Tecnolibertarismo
+Aceleracionismo|Lo más importante es que la IA y otras tecnologías avancen lo más rápido posible.|Aceleracionismo eficaz
+Anarcocapitalismo|Quiere abolir el Estado y dejar incluso la policía y los tribunales a empresas privadas.|Anarcocapitalismo
+Anarquismo individualista|Lo más importante es vivir libre, sin ataduras del Estado ni de las convenciones sociales.|Anarquismo individualista
+Dictadura desarrollista|Limita la libertad política para acelerar el desarrollo económico.|Desarrollismo
+Capitalismo de Estado|Usa el mercado, pero el Estado dirige las industrias y empresas importantes.|Capitalismo de Estado
+Neorreacción|Rechaza la democracia y cree que unos pocos capaces deben dirigir el país como una empresa.|Ilustración oscura
+Fundamentalismo religioso|Sigue la religión de forma estricta y quiere que la ley y la sociedad hagan lo mismo.|Fundamentalismo
+Reaccionarismo|Rechaza los cambios modernos y quiere volver a la sociedad del pasado.|Reacción (política)
+Fascismo|Pone el Estado o la nación por encima del individuo y aplasta la oposición por la fuerza.|Fascismo`};
+</script>
+<script>
+LANG.zh={name:'简体中文',
+ui:{title:'14values (新8values 非官方)',lead:'回答100道题，看看你在七条政治轴线上的位置。本测试以{8v}为基础，加入了人工智能、环境等近年的话题。',start:'开始测试',restart:'重新开始',resume:'继续（已答 {c}/{n} 题）',last:'查看上次结果',time:'大约需要10到15分钟。可以中途停下，之后在同一浏览器里继续。',hint:'点击图标可以查看说明。',
+diffH:'和8values的区别',diff:['保留了原来的四条轴线（经济、外交、政府、社会），又加入了技术、环境和决策三条。原有四条共64题，新的三条共36题。','8values把环保算在“进步”里，这里把它单独分成一条轴线。这样，重视环保的保守派也更容易判断。','每条轴线上，偏向两边的题目数量相同。','去掉了持枪、欧盟等在一些国家不容易回答的题目，也没有只涉及某一个国家的制度或政党的题目。'],
+scoreH:'计分方法',score:['计算方法和8values相同。每道题都有分值，“非常同意”乘以1，“同意”乘以0.5，“中立”乘以0，“反对”乘以−0.5，“非常反对”乘以−1。总分除以满分就是百分比。','相近的思想，是根据七条轴线上的数值有多接近来选出的。新的三条轴线权重稍低。因为结果容易集中在50%附近，比较时会把你与中间的差距乘以1.35。各思想的数值是为本测试估计的，没有学术依据。'],
+credH:'来源和许可',cred:'部分题目、计分方法和结果页面以8values（MIT许可证）为基础。本站不是8values的官方网站。',
+allH:'全部56种思想',qnum:'第 {a} / {n} 题',quit:'保存并退出',back:'上一题',fwd:'下一题',see:'查看结果',ans:['非常同意','同意','中立或不清楚','反对','非常反对'],prev:'已选',keys:'也可以按键盘的1到5作答，按←返回上一题。',
+mine:'和你最接近的思想',shared:'和这个结果最接近的思想',nearH:'相近的思想',nearNote:'思想的判断只供参考，上面七条轴线的结果更准确。',close:'接近度',far:'离你最远的思想是{x}。',saveH:'保存结果',tall:'竖版',wide:'横版',share:'分享图片',save:'保存图片',copy:'复制文字结果',again:'再测一次',top:'返回首页',log:'查看我的回答',wiki:'维基百科',wikiEn:'维基百科（英文版）',copied:'已复制。',copyFail:'无法复制。请长按或右键点击上面的图片保存。',saved:'图片已保存。',saveFail:'无法保存。也可以长按或右键点击图片保存。',closeBtn:'关闭',topics:'涉及的话题',scale:'结果的等级',you:'你',next:'其次接近：',alt:'七条轴线结果的图片',sep:'、'},
+ax:[
+['经济','平等','市场','财富应该怎样分配。','认为应该缩小贫富差距。支持税收和福利。','认为自由竞争最重要。支持减税和私有化。','税收、福利、医疗、物价、继承',['共产主义','社会主义','重视再分配','中间','偏向市场','资本主义','自由放任']],
+['外交','世界','国家','国家应该怎样对待其他国家和外国人。','认为国家之间的合作最重要。支持接收移民。','认为本国利益最重要。支持加强国防。','国防、移民、难民、关税、对外援助',['世界公民','国际主义','重视合作','均衡','爱国','民族主义','本国至上']],
+['政府','自由','权威','国家对个人应该有多大的权力。','认为个人权利最重要。反对国家的监视和管制。','认为需要强有力的政府。重视治安和秩序。','言论自由、监控、死刑、示威、兵役',['无政府','自由意志','自由派','中庸','偏向管制','威权','极权']],
+['社会','进步','传统','习俗和家庭生活是否应该改变。','认为旧习俗应该改变。支持多样的生活方式。','认为传统价值观最重要。重视家庭和道德。','同性婚姻、性别、家庭、学校、宗教',['革命','非常进步','进步','中立','传统','非常传统','复古']],
+['技术','创新','谨慎','应该多快采用新技术。','认为应该尽量使用人工智能等新技术。','认为新技术要先确认安全再使用。','人工智能、自动化、基因编辑、核电、社交媒体',['加速主义','技术乐观','支持技术','均衡','谨慎','怀疑技术','反对技术']],
+['环境','生态','发展','自然和经济冲突时，哪个优先。','认为保护环境比经济更重要。','认为经济和开发比环境更重要。','气候变化、能源、开发、消费、畜牧业',['深层生态','环境最优先','重视环境','兼顾','重视增长','增长最优先','开发至上']],
+['决策','民意','专家','政治决定应该由谁来做。','认为重要的事应该由国民直接决定。','认为政治应该交给专家和议会。','公投、精英、法院、媒体、对制度的信任',['直接民主','民粹','重视民意','均衡','重视专家','偏向专家统治','贤人统治']]],
+note:'这种制度叫作“全民基本收入”。',
+q:`
+应该对富人多征税，用来帮助穷人。
+市场越自由，人就越自由。
+水、电、铁路应该由公共部门经营。
+因为才能和努力不同，收入差距很大也没关系。
+医疗应该对所有人几乎免费。
+即使减少福利，也应该降低税收和社会保险费。
+国家应该每月给每个人发放固定的生活费。
+子女继承父母的财产是正当的。
+比起政府，我更担心大企业的权力。
+不值得为了福利或刺激经济而增加国债。
+物价突然上涨时，政府应该限制价格。
+如果企业更容易解雇员工，经济会变好。
+员工应该有权参与公司的经营决策。
+公共服务私有化以后质量会更好。
+个人拥有的财产应该有上限。
+帮助穷人应该靠家庭和捐款，而不是税收。
+即使对本国不利，也应该遵守国际组织的决定。
+即使成本更高，粮食和能源也应该在本国生产。
+将来全世界应该由一个政府统一管理。
+为了保护国家，可以先发制人。
+比起增强国力，和其他国家保持和平更重要。
+政府应该把本国国民放在外国人前面。
+应该接收更多外国劳动者。
+应该提高进口关税来保护本国产业。
+即使本国有困难，也应该继续援助贫穷国家。
+即使受到其他国家批评，也应该推行符合国家利益的政策。
+应该接收更多难民。
+如果周边国家扩充军备，本国也应该这样做。
+应该减少国防开支，把钱用在外交和国际合作上。
+应该限制外国人和外国企业购买土地。
+本国国民和外国人应该得到同样的帮助。
+国民应该为自己的国家感到自豪。
+任何时候都应该保护批评政府的自由。
+为了防止犯罪和恐怖袭击，政府可以查看个人通信。
+无论什么罪行，都不应该判处死刑。
+对犯罪的刑罚应该更重。
+法律应该允许安乐死。
+在紧急情况下，政府可以限制个人权利。
+吸毒和赌博应该由个人自由决定。
+国家需要一个不顾反对也能推动决定的强势领导人。
+即使是谣言，政府也不应该强制删除网上的帖子。
+政府应该统一管理国民的收入和健康信息。
+不应该强制国民服兵役。
+可以禁止扰乱社会的示威活动。
+可以不遵守错误的法律。
+应该用法律限制儿童使用社交媒体。
+匿名使用网络的权利应该受到保护。
+应该用法律惩罚歧视性言论。
+同性婚姻应该合法。
+即使要花税金，也应该保留传统节日和仪式。
+法律应该规定议员和管理层中女性的比例。
+学校应该多教礼貌和对长辈的尊敬。
+没有合理理由的传统应该取消。
+家庭的团结比个人自由更重要。
+“男子气概”和“女人味”是社会造成的。
+孩子还小的时候，母亲最好留在家里。
+没有结婚的伴侣应该享有和夫妻一样的权利。
+现在的社会对歧视和性别问题过于敏感。
+不做手术也应该可以更改法律上的性别。
+过去的社会比现在好。
+移民可以保持自己的文化生活。
+法律应该依照宗教或传统道德来制定。
+学校应该多教本国过去犯下的错误。
+社会最好不要改变得太快。
+即使有一些风险，也应该加快人工智能的开发。
+在确认安全之前，应该禁止开发比人类更聪明的人工智能。
+即使有人因人工智能失业，也应该推进自动化。
+用作品训练人工智能时，应该得到作者的许可。
+为了预防疾病，可以编辑未出生孩子的基因。
+不应该让人工智能决定判决或录用结果。
+大多数社会问题可以靠技术进步解决。
+智能手机和社交媒体让社会变差了。
+应该更多地使用核电。
+即使效率低，也应该保留现金和人工窗口。
+新技术的规则可以等出现问题以后再考虑。
+应该禁止由人工智能自行决定攻击的武器。
+环境保护应该优先于经济增长。
+如果能增加当地的工作，破坏自然的开发也可以接受。
+即使电费和油价上涨，也应该对碳排放征税。
+如果大国不减少温室气体，本国也不需要减少。
+为了环境，人们应该少吃肉、少坐飞机。
+环境问题被夸大了。
+气候变化是人类面临的最大威胁之一。
+发电时，低电价应该优先于环境影响。
+即使肉和蛋涨价，也应该禁止虐待牲畜的饲养方式。
+经济富裕以后，环境问题会自然解决。
+为了后代，我们现在应该降低生活水平。
+环境方面的规定太严格了。
+重要政策应该由公民投票决定。
+大多数选民并不了解政治。
+现在的政治是为少数精英服务的。
+利率和防疫应该由专家决定，而不是政治家。
+专家和国民意见不同时，应该听国民的。
+即使不受欢迎，必要的政策也应该执行。
+政治家更需要贴近百姓的常识，而不是专业知识。
+参加竞选的人应该先通过知识考试。
+法院不应该推翻民选政府的决定。
+政治家也应该和反对派妥协。
+比起报纸和电视，我更相信个人发布的信息。
+议会和政府机关大体上可以信任。`,
+id:`
+无政府共产主义|主张取消国家和私有财产，大家按需要分享一切。|無政府共產主義
+无政府工团主义|主张取消国家，由工会经营企业和产业。|无政府工团主义
+托洛茨基主义|认为社会主义不能只在一个国家成功，主张世界革命。|托洛茨基主义
+马克思主义|用阶级斗争来看历史，主张工厂和土地归大家所有。|马克思主义
+列宁主义|认为应该由少数训练有素的党员领导革命和国家。|列宁主义
+斯大林主义和毛泽东主义|由强大的党和国家控制经济和社会，在一个国家建设社会主义。|斯大林主义;毛泽东思想
+国家主导的社会主义|国家拥有主要产业，并把财富分配给国民。|國有社會主義
+自由意志社会主义|追求经济平等，但反对强大的国家。|自由意志社會主義
+民主社会主义|希望通过选举和议会，从资本主义走向社会主义。|民主社会主义
+生态社会主义|认为环境危机的原因是资本主义，希望用社会主义来解决。|生態社會主義
+去增长|认为应该停止追求经济增长，减少消费。|去增长
+绿色无政府主义|反对国家，也反对工业社会。理想是在自然中生活的小型共同体。|綠色無政府主義
+绿色政治|以保护环境为中心，也重视和平和公民参与。|綠色政治
+进步主义|主张积极改变社会，消除歧视和不平等。|進步主義
+社会民主主义|保留市场经济，用较高的税收和完善的福利缩小差距。|社會民主主義
+社会自由主义|重视个人自由，认为实现自由需要教育和福利。|社会自由主义
+自由主义|重视个人权利、法治和开放的经济。|自由主义
+自由国际主义|希望通过国际组织和自由贸易扩大各国的合作。|
+世界联邦主义|主张建立世界政府，解决战争和全球问题。|
+和平主义|反对武力，认为争端应该通过对话解决。|和平主義
+供给侧进步主义|主张减少限制，建设更多住房和能源。也叫“丰裕”。|供给侧进步主义
+生态现代主义|认为有了核电等技术，经济增长和环境保护可以同时实现。|
+专家统治|认为国家应该由专家根据数据来管理，而不是政治家。|专家统治
+数字民主|希望利用网络和人工智能，让更多人参与政治。|电子民主
+中间派|不偏向任何一边，按具体问题选择现实的办法。|中间主义
+左翼民粹主义|批评富人和大企业，要求为普通人服务的政治。|左翼民粹主義
+左翼民族主义|希望减少外国影响、保持国家独立，并缩小国民之间的差距。|左翼民族主義
+福利民族主义|支持完善的福利，但认为应该优先照顾本国国民。|
+经济民族主义|用关税和补贴保护本国的产业和就业。|經濟民族主義
+社群主义|认为除了个人自由，对家庭和社区的责任也很重要。|社群主義
+分产主义|认为财产应该由许多家庭和小店拥有，而不是集中在大企业或国家手里。|分产主义
+农本主义|重视农业和乡村生活，反对城市化和工业化。|农本主义
+宗教社会主义|以宗教教义为基础，追求帮助穷人的平等社会。|宗教社会主义
+基督教民主主义|以基督教价值观为基础，也支持福利和国际合作。是欧洲常见的中间偏右思想。|基督教民主主義
+福利保守主义|维护传统和秩序，同时国家积极参与经济和福利。|家长保守主义
+绿色保守主义|认为自然和风景也是应该保护的传统。|綠色保守主義
+后自由主义保守派|批评个人主义和自由市场，希望恢复家庭和社区的联系。|
+温和保守主义|重视现有制度，只在必要的地方慢慢改变。|中間偏右
+保守主义|重视传统、秩序和小政府，反对急剧的改革。|保守主义
+民族保守主义|主张保护国家主权和传统文化，严格管理移民。|民族保守主義
+右翼民粹主义|批评精英和媒体，把本国国民的利益放在第一位。|右翼民粹主義
+新保守主义|支持强大的军队和自由市场，希望把本国的价值观推广到世界。|新保守主義
+新自由主义|希望通过放松管制、私有化和自由贸易来发展经济。|新自由主義
+古典自由主义|限制政府的作用，保护个人自由和自由贸易。|古典自由主义
+自由意志主义|认为只要不妨碍别人，政府就不应该干涉经济和生活。|自由意志主義
+自由意志保守主义|支持小政府和传统价值观，反对介入海外事务。|自由意志保守主義
+技术自由意志主义|认为工程师和创业者能改善社会，希望尽量减少规则。|技术自由意志主义
+加速主义|把人工智能等技术尽快进步放在第一位。|有效加速主義
+无政府资本主义|主张取消国家，连警察和法院也交给民营公司。|無政府資本主義
+个人无政府主义|不受国家和社会常规约束，把个人自由生活放在第一位。|個人無政府主義
+发展型独裁|为了加快经济发展而限制政治自由。|发展性独裁
+国家资本主义|利用市场经济，但重要的产业和企业由国家主导。|国家资本主义
+新反动主义|反对民主，认为应该由少数有能力的人像经营公司一样管理国家。|黑暗启蒙运动
+宗教原教旨主义|严格遵守宗教教义，并希望法律和社会也照此行事。|原教旨主義
+复古主义|反对近代以来的变化，希望回到过去的社会。|反动
+法西斯主义|把国家或民族放在个人之上，用武力压制反对者。|法西斯主义`};
+</script>
+<script>
+LANG.tw={name:'繁體中文',
+ui:{title:'14values (新8values 非官方)',lead:'回答100題，看看你在七條政治軸線上的位置。本測驗以{8v}為基礎，加入了人工智慧、環境等近年的話題。',start:'開始測驗',restart:'重新開始',resume:'繼續（已答 {c}/{n} 題）',last:'查看上次結果',time:'大約需要10到15分鐘。可以中途停下，之後在同一瀏覽器裡繼續。',hint:'點選圖示可以查看說明。',
+diffH:'和8values的差異',diff:['保留了原來的四條軸線（經濟、外交、政府、社會），又加入了技術、環境和決策三條。原有四條共64題，新的三條共36題。','8values把環保算在「進步」裡，這裡把它單獨分成一條軸線。這樣，重視環保的保守派也更容易判斷。','每條軸線上，偏向兩邊的題目數量相同。','去掉了持槍、歐盟等在一些國家不容易回答的題目，也沒有只涉及某一個國家的制度或政黨的題目。'],
+scoreH:'計分方法',score:['計算方法和8values相同。每題都有分數，「非常同意」乘以1，「同意」乘以0.5，「中立」乘以0，「反對」乘以−0.5，「非常反對」乘以−1。總分除以滿分就是百分比。','相近的思想，是根據七條軸線上的數值有多接近來選出的。新的三條軸線權重稍低。因為結果容易集中在50%附近，比較時會把你與中間的差距乘以1.35。各思想的數值是為本測驗估計的，沒有學術依據。'],
+credH:'來源與授權',cred:'部分題目、計分方法和結果頁面以8values（MIT授權條款）為基礎。本站不是8values的官方網站。',
+allH:'全部56種思想',qnum:'第 {a} / {n} 題',quit:'儲存並退出',back:'上一題',fwd:'下一題',see:'查看結果',ans:['非常同意','同意','中立或不清楚','反對','非常反對'],prev:'已選',keys:'也可以按鍵盤的1到5作答，按←返回上一題。',
+mine:'和你最接近的思想',shared:'和這個結果最接近的思想',nearH:'相近的思想',nearNote:'思想的判斷只供參考，上面七條軸線的結果更準確。',close:'接近度',far:'離你最遠的思想是{x}。',saveH:'儲存結果',tall:'直式',wide:'橫式',share:'分享圖片',save:'儲存圖片',copy:'複製文字結果',again:'再測一次',top:'返回首頁',log:'查看我的回答',wiki:'維基百科',wikiEn:'維基百科（英文版）',copied:'已複製。',copyFail:'無法複製。請長按或右鍵點選上面的圖片儲存。',saved:'圖片已儲存。',saveFail:'無法儲存。也可以長按或右鍵點選圖片儲存。',closeBtn:'關閉',topics:'涉及的話題',scale:'結果的等級',you:'你',next:'其次接近：',alt:'七條軸線結果的圖片',sep:'、'},
+ax:[
+['經濟','平等','市場','財富應該怎樣分配。','認為應該縮小貧富差距。支持稅收和福利。','認為自由競爭最重要。支持減稅和民營化。','稅收、福利、醫療、物價、繼承',['共產主義','社會主義','重視再分配','中間','偏向市場','資本主義','自由放任']],
+['外交','世界','國家','國家應該怎樣對待其他國家和外國人。','認為國家之間的合作最重要。支持接納移民。','認為本國利益最重要。支持加強國防。','國防、移民、難民、關稅、對外援助',['世界公民','國際主義','重視合作','均衡','愛國','民族主義','本國至上']],
+['政府','自由','權威','國家對個人應該有多大的權力。','認為個人權利最重要。反對國家的監視和管制。','認為需要強而有力的政府。重視治安和秩序。','言論自由、監控、死刑、示威、兵役',['無政府','自由意志','自由派','中庸','偏向管制','威權','極權']],
+['社會','進步','傳統','習俗和家庭生活是否應該改變。','認為舊習俗應該改變。支持多元的生活方式。','認為傳統價值觀最重要。重視家庭和道德。','同性婚姻、性別、家庭、學校、宗教',['革命','非常進步','進步','中立','傳統','非常傳統','復古']],
+['技術','創新','謹慎','應該多快採用新技術。','認為應該盡量使用人工智慧等新技術。','認為新技術要先確認安全再使用。','人工智慧、自動化、基因編輯、核能發電、社群媒體',['加速主義','技術樂觀','支持技術','均衡','謹慎','懷疑技術','反對技術']],
+['環境','生態','發展','自然和經濟衝突時，哪個優先。','認為保護環境比經濟更重要。','認為經濟和開發比環境更重要。','氣候變遷、能源、開發、消費、畜牧業',['深層生態','環境最優先','重視環境','兼顧','重視成長','成長最優先','開發至上']],
+['決策','民意','專家','政治決定應該由誰來做。','認為重要的事應該由國民直接決定。','認為政治應該交給專家和議會。','公投、菁英、法院、媒體、對制度的信任',['直接民主','民粹','重視民意','均衡','重視專家','偏向專家統治','賢人統治']]],
+note:'這種制度叫作「全民基本收入」。',
+q:`
+應該對富人多徵稅，用來幫助窮人。
+市場越自由，人就越自由。
+水、電、鐵路應該由公共部門經營。
+因為才能和努力不同，收入差距很大也沒關係。
+醫療應該對所有人幾乎免費。
+即使減少福利，也應該降低稅收和社會保險費。
+國家應該每月給每個人發放固定的生活費。
+子女繼承父母的財產是正當的。
+比起政府，我更擔心大企業的權力。
+不值得為了福利或刺激經濟而增加公債。
+物價突然上漲時，政府應該限制價格。
+如果企業更容易解僱員工，經濟會變好。
+員工應該有權參與公司的經營決策。
+公共服務民營化以後品質會更好。
+個人擁有的財產應該有上限。
+幫助窮人應該靠家庭和捐款，而不是稅收。
+即使對本國不利，也應該遵守國際組織的決定。
+即使成本更高，糧食和能源也應該在本國生產。
+將來全世界應該由一個政府統一管理。
+為了保護國家，可以先發制人。
+比起增強國力，和其他國家保持和平更重要。
+政府應該把本國國民放在外國人前面。
+應該接納更多外國勞動者。
+應該提高進口關稅來保護本國產業。
+即使本國有困難，也應該繼續援助貧窮國家。
+即使受到其他國家批評，也應該推行符合國家利益的政策。
+應該接納更多難民。
+如果周邊國家擴充軍備，本國也應該這樣做。
+應該減少國防開支，把錢用在外交和國際合作上。
+應該限制外國人和外國企業購買土地。
+本國國民和外國人應該得到同樣的幫助。
+國民應該為自己的國家感到自豪。
+任何時候都應該保護批評政府的自由。
+為了防止犯罪和恐怖攻擊，政府可以查看個人通訊。
+無論什麼罪行，都不應該判處死刑。
+對犯罪的刑罰應該更重。
+法律應該允許安樂死。
+在緊急情況下，政府可以限制個人權利。
+吸毒和賭博應該由個人自由決定。
+國家需要一個不顧反對也能推動決定的強勢領導人。
+即使是謠言，政府也不應該強制刪除網路上的貼文。
+政府應該統一管理國民的收入和健康資訊。
+不應該強制國民服兵役。
+可以禁止擾亂社會的示威活動。
+可以不遵守錯誤的法律。
+應該用法律限制兒童使用社群媒體。
+匿名使用網路的權利應該受到保護。
+應該用法律懲罰歧視性言論。
+同性婚姻應該合法。
+即使要花稅金，也應該保留傳統節日和儀式。
+法律應該規定議員和管理層中女性的比例。
+學校應該多教禮貌和對長輩的尊敬。
+沒有合理理由的傳統應該取消。
+家庭的團結比個人自由更重要。
+「男子氣概」和「女人味」是社會造成的。
+孩子還小的時候，母親最好留在家裡。
+沒有結婚的伴侶應該享有和夫妻一樣的權利。
+現在的社會對歧視和性別問題過於敏感。
+不做手術也應該可以更改法律上的性別。
+過去的社會比現在好。
+移民可以保持自己的文化生活。
+法律應該依照宗教或傳統道德來制定。
+學校應該多教本國過去犯下的錯誤。
+社會最好不要改變得太快。
+即使有一些風險，也應該加快人工智慧的開發。
+在確認安全之前，應該禁止開發比人類更聰明的人工智慧。
+即使有人因人工智慧失業，也應該推動自動化。
+用作品訓練人工智慧時，應該得到作者的許可。
+為了預防疾病，可以編輯未出生孩子的基因。
+不應該讓人工智慧決定判決或錄用結果。
+大多數社會問題可以靠技術進步解決。
+智慧型手機和社群媒體讓社會變差了。
+應該更多地使用核能發電。
+即使效率低，也應該保留現金和人工櫃檯。
+新技術的規則可以等出現問題以後再考慮。
+應該禁止由人工智慧自行決定攻擊的武器。
+環境保護應該優先於經濟成長。
+如果能增加當地的工作，破壞自然的開發也可以接受。
+即使電費和油價上漲，也應該對碳排放徵稅。
+如果大國不減少溫室氣體，本國也不需要減少。
+為了環境，人們應該少吃肉、少坐飛機。
+環境問題被誇大了。
+氣候變遷是人類面臨的最大威脅之一。
+發電時，低電價應該優先於環境影響。
+即使肉和蛋漲價，也應該禁止虐待牲畜的飼養方式。
+經濟富裕以後，環境問題會自然解決。
+為了後代，我們現在應該降低生活水準。
+環境方面的規定太嚴格了。
+重要政策應該由公民投票決定。
+大多數選民並不了解政治。
+現在的政治是為少數菁英服務的。
+利率和防疫應該由專家決定，而不是政治家。
+專家和國民意見不同時，應該聽國民的。
+即使不受歡迎，必要的政策也應該執行。
+政治家更需要貼近百姓的常識，而不是專業知識。
+參加競選的人應該先透過知識考試。
+法院不應該推翻民選政府的決定。
+政治家也應該和反對派妥協。
+比起報紙和電視，我更相信個人發布的資訊。
+議會和政府機關大體上可以信任。`,
+id:`
+無政府共產主義|主張取消國家和私有財產，大家依需要分享一切。|無政府共產主義
+無政府工團主義|主張取消國家，由工會經營企業和產業。|无政府工团主义
+托洛斯基主義|認為社會主義不能只在一個國家成功，主張世界革命。|托洛斯基主义
+馬克思主義|用階級鬥爭來看歷史，主張工廠和土地歸大家所有。|马克思主义
+列寧主義|認為應該由少數訓練有素的黨員領導革命和國家。|列宁主义
+史達林主義和毛澤東主義|由強大的黨和國家控制經濟和社會，在一個國家建設社會主義。|史達林主义;毛泽东思想
+國家主導的社會主義|國家擁有主要產業，並把財富分配給國民。|國有社會主義
+自由意志社會主義|追求經濟平等，但反對強大的國家。|自由意志社會主義
+民主社會主義|希望透過選舉和議會，從資本主義走向社會主義。|民主社会主义
+生態社會主義|認為環境危機的原因是資本主義，希望用社會主義來解決。|生態社會主義
+去成長|認為應該停止追求經濟成長，減少消費。|去增长
+綠色無政府主義|反對國家，也反對工業社會。理想是在自然中生活的小型共同體。|綠色無政府主義
+綠色政治|以保護環境為中心，也重視和平和公民參與。|綠色政治
+進步主義|主張積極改變社會，消除歧視和不平等。|進步主義
+社會民主主義|保留市場經濟，用較高的稅收和完善的福利縮小差距。|社會民主主義
+社會自由主義|重視個人自由，認為實現自由需要教育和福利。|社会自由主义
+自由主義|重視個人權利、法治和開放的經濟。|自由主义
+自由國際主義|希望透過國際組織和自由貿易擴大各國的合作。|
+世界聯邦主義|主張建立世界政府，解決戰爭和全球問題。|
+和平主義|反對武力，認為爭端應該透過對話解決。|和平主義
+供給面進步主義|主張減少限制，興建更多住宅和能源。也叫「豐裕」。|供给侧进步主义
+生態現代主義|認為有了核能發電等技術，經濟成長和環境保護可以同時實現。|
+專家統治|認為國家應該由專家根據數據來管理，而不是政治家。|专家统治
+數位民主|希望利用網路和人工智慧，讓更多人參與政治。|电子民主
+中間派|不偏向任何一邊，依具體問題選擇現實的辦法。|中间主义
+左翼民粹主義|批評富人和大企業，要求為普通人服務的政治。|左翼民粹主義
+左翼民族主義|希望減少外國影響、保持國家獨立，並縮小國民之間的差距。|左翼民族主義
+福利民族主義|支持完善的福利，但認為應該優先照顧本國國民。|
+經濟民族主義|用關稅和補貼保護本國的產業和就業。|經濟民族主義
+社群主義|認為除了個人自由，對家庭和社區的責任也很重要。|社群主義
+分產主義|認為財產應該由許多家庭和小店擁有，而不是集中在大企業或國家手裡。|分产主义
+農本主義|重視農業和鄉村生活，反對都市化和工業化。|农本主义
+宗教社會主義|以宗教教義為基礎，追求幫助窮人的平等社會。|宗教社会主义
+基督教民主主義|以基督教價值觀為基礎，也支持福利和國際合作。是歐洲常見的中間偏右思想。|基督教民主主義
+福利保守主義|維護傳統和秩序，同時國家積極參與經濟和福利。|家长保守主义
+綠色保守主義|認為自然和風景也是應該保護的傳統。|綠色保守主義
+後自由主義保守派|批評個人主義和自由市場，希望恢復家庭和社區的連結。|
+溫和保守主義|重視現有制度，只在必要的地方慢慢改變。|中間偏右
+保守主義|重視傳統、秩序和小政府，反對急劇的改革。|保守主义
+民族保守主義|主張保護國家主權和傳統文化，嚴格管理移民。|民族保守主義
+右翼民粹主義|批評菁英和媒體，把本國國民的利益放在第一位。|右翼民粹主義
+新保守主義|支持強大的軍隊和自由市場，希望把本國的價值觀推廣到世界。|新保守主義
+新自由主義|希望透過放鬆管制、民營化和自由貿易來發展經濟。|新自由主義
+古典自由主義|限制政府的作用，保護個人自由和自由貿易。|古典自由主义
+自由意志主義|認為只要不妨礙別人，政府就不應該干涉經濟和生活。|自由意志主義
+自由意志保守主義|支持小政府和傳統價值觀，反對介入海外事務。|自由意志保守主義
+技術自由意志主義|認為工程師和創業者能改善社會，希望盡量減少規則。|技术自由意志主义
+加速主義|把人工智慧等技術盡快進步放在第一位。|有效加速主義
+無政府資本主義|主張取消國家，連警察和法院也交給民間公司。|無政府資本主義
+個人無政府主義|不受國家和社會常規約束，把個人自由生活放在第一位。|個人無政府主義
+發展型獨裁|為了加快經濟發展而限制政治自由。|发展性独裁
+國家資本主義|利用市場經濟，但重要的產業和企業由國家主導。|国家资本主义
+新反動主義|反對民主，認為應該由少數有能力的人像經營公司一樣管理國家。|黑暗启蒙运动
+宗教基本教義主義|嚴格遵守宗教教義，並希望法律和社會也照此行事。|原教旨主義
+復古主義|反對近代以來的變化，希望回到過去的社會。|反动
+法西斯主義|把國家或民族放在個人之上，用武力壓制反對者。|法西斯主义`};
+</script>
+<script>
+LANG.ko={name:'한국어',
+ui:{title:'14values (새로운 8values, 비공식)',lead:'100개의 문장에 답하면 나의 정치적 생각을 7개의 축으로 보여 줍니다. {8v}를 바탕으로 AI와 환경 같은 최근 주제를 더했습니다.',start:'테스트 시작',restart:'처음부터 시작',resume:'이어서 하기 ({c}/{n} 답변 완료)',last:'지난 결과 보기',time:'10~15분 정도 걸립니다. 중간에 멈춰도 같은 브라우저에서 이어서 할 수 있습니다.',hint:'아이콘을 누르면 설명이 나옵니다.',
+diffH:'8values와 다른 점',diff:['원래의 네 축(경제, 외교, 정부, 사회)에 기술, 환경, 결정 방식의 세 축을 더했습니다. 원래 네 축은 64문항, 새로운 세 축은 36문항입니다.','8values에서는 환경 보호가 ‘진보’에 들어 있었지만 여기서는 따로 나눴습니다. 그래서 환경을 중요하게 생각하는 보수도 구분하기 쉽습니다.','모든 축에서 양쪽으로 기우는 문항의 수를 똑같이 맞췄습니다.','총기 소유나 EU처럼 나라에 따라 답하기 어려운 문항은 뺐습니다. 한 나라의 제도나 정당에 관한 문항도 없습니다.'],
+scoreH:'채점 방법',score:['계산 방법은 8values와 같습니다. 문항마다 점수가 있고, ‘매우 찬성’은 1배, ‘찬성’은 0.5배, ‘중립’은 0배, ‘반대’는 −0.5배, ‘매우 반대’는 −1배로 더합니다. 합계를 만점으로 나눈 값이 결과의 %입니다.','가까운 사상은 7개 축의 수치가 얼마나 비슷한지로 고릅니다. 새로운 세 축은 조금 가볍게 계산합니다. 결과가 50% 근처에 모이기 쉬워서, 비교할 때는 가운데와의 차이에 1.35를 곱합니다. 각 사상의 수치는 이 테스트를 위해 정한 어림값이며 학술적 근거는 없습니다.'],
+credH:'출처와 라이선스',cred:'일부 문항, 채점 방법, 결과 화면은 8values(MIT 라이선스)를 바탕으로 했습니다. 8values의 공식 사이트가 아닙니다.',
+allH:'56가지 사상 모두 보기',qnum:'{a} / {n}',quit:'저장하고 나가기',back:'이전',fwd:'다음',see:'결과 보기',ans:['매우 찬성','찬성','중립 또는 잘 모름','반대','매우 반대'],prev:'내 답변',keys:'키보드 1~5로도 답할 수 있습니다. ←를 누르면 이전 문항으로 돌아갑니다.',
+mine:'나와 가장 가까운 사상',shared:'이 결과와 가장 가까운 사상',nearH:'가까운 사상',nearNote:'사상 판정은 참고용입니다. 위의 7개 축 결과가 더 정확합니다.',close:'가까운 정도',far:'가장 먼 사상은 {x}입니다.',saveH:'결과 저장하기',tall:'세로',wide:'가로',share:'이미지 공유',save:'이미지 저장',copy:'글로 복사',again:'다시 하기',top:'처음 화면으로',log:'내 답변 보기',wiki:'위키백과',wikiEn:'위키백과 (영어판)',copied:'복사했습니다.',copyFail:'복사하지 못했습니다. 위 이미지를 길게 누르거나 오른쪽 클릭해 저장해 주세요.',saved:'이미지를 저장했습니다.',saveFail:'저장하지 못했습니다. 이미지를 길게 누르거나 오른쪽 클릭해도 저장할 수 있습니다.',closeBtn:'닫기',topics:'나오는 주제',scale:'결과 단계',you:'나',next:'다음으로 가까운 사상: ',alt:'7개 축의 결과 이미지',sep:', '},
+ax:[
+['경제','평등','시장','부를 어떻게 나눌지에 대한 생각입니다.','빈부 격차를 줄여야 한다고 봅니다. 세금과 복지에 찬성합니다.','자유로운 경쟁이 중요하다고 봅니다. 감세와 민영화에 찬성합니다.','세금, 복지, 의료, 물가, 상속',['공산주의적','사회주의적','재분배 중시','중도','시장 쪽','자본주의적','자유방임']],
+['외교','세계','국가','다른 나라와 외국인을 어떻게 대할지에 대한 생각입니다.','나라 사이의 협력이 중요하다고 봅니다. 이민 수용에 찬성합니다.','자국의 이익이 중요하다고 봅니다. 국방 강화에 찬성합니다.','국방, 이민, 난민, 관세, 해외 원조',['세계 시민적','국제주의','협력적','균형','애국적','국가주의적','자국 우선']],
+['정부','자유','권위','국가가 개인에게 얼마나 큰 힘을 가져야 하는지에 대한 생각입니다.','개인의 권리가 중요하다고 봅니다. 국가의 감시와 규제에 반대합니다.','강한 정부가 필요하다고 봅니다. 치안과 질서를 중시합니다.','표현의 자유, 감시, 사형, 시위, 병역',['무정부적','철저한 자유주의','자유주의적','중용','통제 쪽','권위주의적','전체주의적']],
+['사회','진보','전통','관습과 가족의 모습이 바뀌어야 하는지에 대한 생각입니다.','오래된 관습은 바꿔야 한다고 봅니다. 다양한 삶의 방식에 찬성합니다.','예로부터의 가치관이 중요하다고 봅니다. 가족과 도덕을 중시합니다.','동성혼, 젠더, 가족, 학교, 종교',['혁명적','매우 진보적','진보적','중립','전통적','매우 전통적','복고적']],
+['기술','혁신','신중','새로운 기술을 얼마나 빨리 받아들일지에 대한 생각입니다.','AI 같은 새 기술을 적극적으로 써야 한다고 봅니다.','새 기술은 안전을 확인한 뒤에 써야 한다고 봅니다.','AI, 자동화, 유전자 편집, 원자력, SNS',['가속주의','기술 낙관','기술 추진','균형','신중','기술 회의','기술 거부']],
+['환경','생태','성장','자연과 경제가 부딪칠 때 무엇이 먼저인지에 대한 생각입니다.','경제보다 환경 보호가 중요하다고 봅니다.','환경보다 경제와 개발이 중요하다고 봅니다.','기후 변화, 에너지, 개발, 소비, 축산',['환경 지상','환경 최우선','환경 중시','양립','성장 중시','성장 최우선','개발 지상']],
+['결정 방식','민의','전문','정치적 결정을 누가 해야 하는지에 대한 생각입니다.','중요한 일은 국민이 직접 정해야 한다고 봅니다.','정치는 전문가와 의회에 맡겨야 한다고 봅니다.','국민투표, 엘리트, 법원, 언론, 제도에 대한 신뢰',['직접 민주주의','포퓰리즘적','민의 중시','균형','전문가 중시','전문가 통치 쪽','현인 통치']]],
+note:'‘기본소득’이라고 부르는 제도입니다.',
+q:`
+부유층의 세금을 올려 가난한 사람을 도와야 한다.
+시장이 자유로울수록 사람도 자유로워진다.
+전기, 수도, 철도는 공공 부문이 운영해야 한다.
+재능과 노력에 따라 소득이 크게 차이 나는 것은 괜찮다.
+의료비는 모두에게 거의 무료여야 한다.
+복지를 줄이더라도 세금과 보험료를 낮춰야 한다.
+국가는 모든 사람에게 매달 일정한 생활비를 줘야 한다.
+자녀가 부모의 재산을 물려받는 것은 정당하다.
+정부의 힘보다 대기업의 힘이 더 걱정된다.
+나랏빚을 늘리면서까지 복지나 경기 부양을 할 필요는 없다.
+물가가 갑자기 오르면 정부가 가격 상한을 정해야 한다.
+회사가 직원을 쉽게 해고할 수 있으면 경제가 좋아진다.
+직원도 회사 경영 방침을 정할 권리를 가져야 한다.
+공공 서비스는 민영화하면 질이 더 좋아진다.
+개인이 가질 수 있는 재산에는 상한이 있어야 한다.
+가난한 사람을 돕는 일은 세금이 아니라 가족과 기부가 맡아야 한다.
+자국에 불리하더라도 국제기구의 결정은 따라야 한다.
+비용이 더 들더라도 식량과 에너지는 자국에서 생산해야 한다.
+앞으로 세계를 하나의 정부로 합쳐야 한다.
+나라를 지키기 위해서라면 선제공격도 괜찮다.
+국력을 키우는 것보다 다른 나라와 평화롭게 지내는 것이 중요하다.
+정부는 외국인보다 자국민을 우선해야 한다.
+외국인 노동자를 더 많이 받아들여야 한다.
+국내 산업을 지키기 위해 수입품 관세를 올려야 한다.
+자국이 어려울 때도 가난한 나라에 대한 원조는 계속해야 한다.
+다른 나라가 비판해도 국익에 맞는 정책은 추진해야 한다.
+난민을 더 많이 받아들여야 한다.
+주변국이 군비를 늘리면 자국도 늘려야 한다.
+국방비를 줄여 외교와 국제 협력에 써야 한다.
+외국인과 외국 기업의 토지 구매는 제한해야 한다.
+자국민과 외국인을 똑같이 도와야 한다.
+국민은 자기 나라에 자부심을 가져야 한다.
+정부를 비판할 자유는 언제나 보호되어야 한다.
+범죄와 테러를 막기 위해서라면 정부가 개인의 통신을 조사해도 된다.
+어떤 범죄라도 사형에 처해서는 안 된다.
+범죄에 대한 처벌은 더 무거워져야 한다.
+안락사를 법으로 인정해야 한다.
+비상사태에는 정부가 개인의 권리를 제한해도 된다.
+약물과 도박은 개인의 자유에 맡겨야 한다.
+나라에는 반대가 있어도 일을 밀고 나가는 강한 지도자가 필요하다.
+가짜 뉴스라도 정부가 인터넷 글을 지우게 해서는 안 된다.
+정부가 국민의 소득과 건강 정보를 한곳에서 관리하는 것이 좋다.
+국민에게 병역을 의무로 지워서는 안 된다.
+사회를 혼란스럽게 하는 시위는 금지해도 된다.
+잘못된 법은 지키지 않아도 된다.
+어린이의 SNS 이용은 법으로 제한해야 한다.
+인터넷을 익명으로 쓸 권리는 보호되어야 한다.
+차별적인 발언은 법으로 처벌해야 한다.
+동성혼을 법으로 인정해야 한다.
+전통 축제와 행사는 세금을 써서라도 지켜야 한다.
+의원과 관리직의 일정 비율을 여성으로 하도록 법으로 정해야 한다.
+학교에서 예절과 어른에 대한 공경을 더 가르쳐야 한다.
+합리적인 이유가 없는 전통은 없애야 한다.
+개인의 자유보다 가족의 화합이 더 중요하다.
+‘남자다움’과 ‘여자다움’은 사회가 만든 것이다.
+아이가 어릴 때는 어머니가 집에 있는 것이 좋다.
+결혼하지 않은 커플에게도 부부와 같은 권리를 인정해야 한다.
+요즘 사회는 차별과 젠더 문제에 너무 예민하다.
+수술을 받지 않아도 법적 성별을 바꿀 수 있어야 한다.
+지금보다 옛날 사회가 더 좋았다.
+이민자는 자기 문화를 지키며 살아도 된다.
+법은 종교나 전통적인 도덕에 따라 만들어야 한다.
+학교에서 자국이 과거에 저지른 잘못을 더 가르쳐야 한다.
+사회는 너무 급하게 바꾸지 않는 것이 좋다.
+위험이 조금 있더라도 AI 개발은 서둘러야 한다.
+인간보다 똑똑한 AI의 개발은 안전이 확인될 때까지 금지해야 한다.
+AI 때문에 일자리를 잃는 사람이 있어도 자동화는 추진해야 한다.
+AI 학습에 작품을 쓸 때는 작가의 허락을 받아야 한다.
+질병을 막기 위해서라면 태어나기 전 아이의 유전자를 편집해도 된다.
+재판 판결이나 채용 여부를 AI가 정하게 해서는 안 된다.
+사회 문제는 대부분 기술 발전으로 해결할 수 있다.
+스마트폰과 SNS 때문에 사회가 나빠졌다.
+원자력 발전을 더 활용해야 한다.
+효율이 낮더라도 현금과 대면 창구는 남겨야 한다.
+새 기술에 대한 규제는 문제가 생긴 뒤에 생각해도 된다.
+AI가 스스로 판단해 공격하는 무기는 금지해야 한다.
+경제 성장보다 환경 보호를 우선해야 한다.
+지역 일자리가 늘어난다면 자연을 해치는 개발도 어쩔 수 없다.
+전기료와 기름값이 오르더라도 탄소 배출에 세금을 매겨야 한다.
+강대국이 온실가스를 줄이지 않는다면 자국도 줄일 필요가 없다.
+환경을 위해 고기를 덜 먹고 비행기를 덜 타야 한다.
+환경 문제는 과장되어 있다.
+기후 변화는 인류에게 가장 큰 위협 가운데 하나다.
+발전 방식은 환경 영향보다 싼 전기료를 우선해야 한다.
+고기와 달걀 값이 오르더라도 가축을 괴롭히는 사육은 금지해야 한다.
+경제가 풍요로워지면 환경 문제는 저절로 해결된다.
+미래 세대를 위해 지금의 생활 수준을 낮춰야 한다.
+환경 규제는 너무 엄격하다.
+중요한 정책은 국민투표로 정해야 한다.
+대부분의 유권자는 정치를 잘 모른다.
+지금의 정치는 소수 엘리트를 위해 움직인다.
+금리와 감염병 대책은 정치인이 아니라 전문가가 정해야 한다.
+전문가와 국민의 의견이 다르면 국민의 의견을 따라야 한다.
+국민이 싫어하더라도 필요한 정책은 실행해야 한다.
+정치인에게는 전문 지식보다 서민의 감각이 필요하다.
+선거에 출마하는 사람은 지식을 확인하는 시험을 봐야 한다.
+선거로 뽑힌 정부의 결정을 법원이 뒤집어서는 안 된다.
+정치인은 반대파와도 타협해야 한다.
+신문과 방송보다 개인이 올리는 정보를 더 믿는다.
+의회와 관공서는 대체로 믿을 수 있다.`,
+id:`
+아나르코공산주의|국가와 사유 재산을 없애고 필요한 것을 함께 나누는 사회를 원합니다.|아나르코공산주의
+아나르코생디칼리슴|국가를 없애고 노동조합이 회사와 산업을 운영하는 사회를 원합니다.|아나르코생디칼리슴
+트로츠키주의|한 나라만으로는 사회주의가 성공할 수 없다고 보고 세계 혁명을 주장합니다.|트로츠키주의
+마르크스주의|역사를 계급의 대립으로 보고 공장과 토지를 함께 소유하는 사회를 원합니다.|마르크스주의
+레닌주의|잘 훈련된 소수의 당이 혁명을 일으키고 나라를 이끌어야 한다고 봅니다.|레닌주의
+스탈린주의와 마오주의|강력한 당과 국가가 경제와 사회를 관리해 자기 나라에서 사회주의를 이루려 합니다.|스탈린주의;마오쩌둥 사상
+국가 주도 사회주의|국가가 주요 산업을 소유하고 국민에게 부를 나눕니다.|국가사회주의
+자유지상주의적 사회주의|경제적 평등을 원하지만 강한 국가에는 반대합니다.|자유지상주의적 사회주의
+민주사회주의|선거와 의회를 통해 자본주의를 사회주의에 가깝게 바꾸려 합니다.|민주사회주의
+생태사회주의|환경 문제의 원인이 자본주의에 있다고 보고 사회주의로 해결하려 합니다.|생태사회주의
+탈성장|경제 성장을 목표로 삼지 말고 소비를 줄여야 한다고 봅니다.|역성장
+녹색 아나키즘|국가와 산업화에 모두 반대합니다. 자연 속의 작은 공동체를 이상으로 삼습니다.|녹색아나키즘
+녹색 정치|환경 보호를 중심에 두고 평화와 시민 참여도 중시합니다.|녹색정치
+진보주의|차별과 격차를 없애기 위해 사회를 적극적으로 바꾸려 합니다.|진보주의
+사회민주주의|시장 경제를 유지하면서 높은 세금과 두터운 복지로 격차를 줄입니다.|사회민주주의
+사회자유주의|개인의 자유를 중시하며, 이를 위해 교육과 복지가 필요하다고 봅니다.|사회자유주의
+자유주의|개인의 권리와 법치, 열린 경제를 중시합니다.|자유주의
+자유주의적 국제주의|국제기구와 자유 무역을 통해 나라 사이의 협력을 넓히려 합니다.|
+세계 연방주의|전쟁과 지구적 문제를 해결하기 위해 세계 정부를 만들려 합니다.|
+평화주의|군사력에 반대하고 분쟁은 대화로 풀어야 한다고 봅니다.|평화주의
+공급 중시 진보주의|규제를 줄여 주택과 에너지를 늘리려 합니다. ‘어번던스’라고도 합니다.|
+생태근대주의|원자력 같은 기술을 쓰면 경제 성장과 환경 보호를 함께 이룰 수 있다고 봅니다.|생태근대주의
+기술관료제|정치인이 아니라 전문가가 데이터를 바탕으로 나라를 운영해야 한다고 봅니다.|기술관료제
+디지털 민주주의|인터넷과 AI를 활용해 더 많은 사람이 정치에 참여하게 하려 합니다.|전자민주주의
+중도|어느 한쪽으로 치우치지 않고 문제마다 현실적인 답을 고릅니다.|중도주의
+좌익 포퓰리즘|부유층과 대기업을 비판하고 서민을 위한 정치를 요구합니다.|좌익 포퓰리즘
+좌익 민족주의|외국의 영향을 줄여 나라의 자립을 지키고 국민 사이의 격차도 줄이려 합니다.|좌익 내셔널리즘
+복지 민족주의|두터운 복지에 찬성하지만 자국민을 우선해야 한다고 봅니다.|
+경제 민족주의|관세와 보조금으로 국내 산업과 일자리를 지키려 합니다.|경제 내셔널리즘
+공동체주의|개인의 자유뿐 아니라 가족과 지역에 대한 책임도 중요하다고 봅니다.|공동체주의
+분배주의|재산을 대기업이나 국가가 아니라 많은 가정과 작은 가게가 가져야 한다고 봅니다.|분배주의
+농본주의|농업과 농촌 생활을 중시하고 도시화와 산업화에 반대합니다.|농본주의
+종교 사회주의|종교의 가르침을 바탕으로 가난한 사람을 돕는 평등한 사회를 원합니다.|종교 사회주의
+기독교 민주주의|기독교의 가치관을 바탕으로 복지와 국제 협력도 중시합니다. 유럽에 많은 중도우파 사상입니다.|기독교 민주주의
+복지 보수주의|전통과 질서를 지키면서 국가가 경제와 복지에도 적극적으로 나섭니다.|가부장적 보수주의
+녹색 보수주의|자연과 경관도 지켜야 할 전통의 하나로 봅니다.|녹색보수주의
+탈자유주의 보수|개인주의와 자유 시장을 모두 비판하고 가족과 지역의 유대를 되살리려 합니다.|탈자유주의
+온건 보수주의|지금의 제도를 중시하고 필요한 곳만 조금씩 바꿉니다.|중도우파
+보수주의|전통과 질서, 작은 정부를 중시합니다. 급격한 개혁에는 반대합니다.|보수주의
+국민보수주의|나라의 주권과 전통문화를 지키고 이민을 엄격히 관리하려 합니다.|국민보수주의
+우익 포퓰리즘|엘리트와 언론을 비판하고 자국민의 이익을 가장 앞에 둡니다.|우익 포퓰리즘
+신보수주의|강한 군사력과 자유 시장을 지지하고 자국의 가치관을 세계에 퍼뜨리려 합니다.|신보수주의
+신자유주의|규제 완화, 민영화, 자유 무역으로 경제를 성장시키려 합니다.|신자유주의
+고전적 자유주의|정부의 역할을 줄여 개인의 자유와 자유로운 거래를 지킵니다.|고전적 자유주의
+자유지상주의|남에게 피해를 주지 않는 한 정부가 경제와 생활에 간섭하지 말아야 한다고 봅니다.|자유지상주의
+보수적 자유지상주의|작은 정부와 전통적 가치관을 지지하고 해외 문제에 개입하는 데 반대합니다.|자유지상주의적 보수주의
+기술 자유지상주의|기술자와 창업가가 사회를 좋게 만든다고 보고 규제를 최대한 줄이려 합니다.|기술자유주의
+가속주의|AI 같은 기술을 되도록 빨리 발전시키는 것을 가장 중요하게 봅니다.|효과적 가속주의
+아나르코자본주의|국가를 없애고 경찰과 재판까지 민간 회사에 맡기려 합니다.|아나르코자본주의
+개인주의적 아나키즘|국가나 사회의 관습에 얽매이지 않고 개인이 자유롭게 사는 것을 가장 중요하게 봅니다.|개인주의적 아나키즘
+개발 독재|경제 발전을 서두르기 위해 정치적 자유를 제한합니다.|개발주의
+국가자본주의|시장 경제를 쓰지만 중요한 산업과 기업은 국가가 이끕니다.|국가자본주의
+신반동주의|민주주의에 반대하고 유능한 소수가 회사처럼 나라를 경영해야 한다고 봅니다.|암흑 계몽주의
+종교 근본주의|종교의 가르침을 엄격히 지키고 법과 사회도 그에 맞추려 합니다.|근본주의
+복고주의|근대 이후의 변화에 반대하고 옛날 사회로 돌아가려 합니다.|반동주의
+파시즘|국가나 민족을 개인보다 위에 두고 반대하는 사람을 힘으로 억누릅니다.|파시즘`};
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),K=AXES.map(a=>a.k),N=QW.length,MULT=[1,.5,0,-.5,-1];
+for(const l of Object.values(LANG)){l.q=l.q.trim().split('\n');l.id=l.id.trim().split('\n').map(x=>x.split('|'))}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fill=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]??m);
+/* 出題順: 同じ軸が続かないように均等に混ぜる（固定） */
+const main=w=>K.reduce((b,k)=>Math.abs(w[k]||0)>Math.abs(w[b]||0)?k:b);
+const ORDER=(()=>{const g=Object.fromEntries(K.map(k=>[k,[]]));QW.forEach((q,i)=>g[main(q)].push(i));
+  return K.flatMap((k,a)=>g[k].map((i,j)=>[(j+(a*3%7+.5)/7)/g[k].length,i])).sort((x,y)=>x[0]-y[0]||x[1]-y[1]).map(x=>x[1])})();
+/* 採点 */
+const score=ans=>K.map(k=>{let s=0,m=0;QW.forEach((q,i)=>{const w=q[k]||0;m+=Math.abs(w);if(ans[i]!=null)s+=w*MULT[ans[i]]});return Math.round(1000*(m+s)/(2*m))/10});
+const W=[1,1,1,1,.6,.6,.6],GAIN=1.35;
+const rank=v=>{const u=v.map(x=>Math.max(0,Math.min(100,50+(x-50)*GAIN))),sw=W.reduce((a,b)=>a+b);
+  return IS.map((s,i)=>({i,m:100-Math.sqrt(s.reduce((t,x,j)=>t+W[j]*(x-u[j])**2,0)/sw)})).sort((a,b)=>b.m-a.m)};
+const step=v=>v>90?0:v>75?1:v>60?2:v>=40?3:v>=25?4:v>=10?5:6;
+globalThis.T14={ORDER,score,rank,main};
+
+/* 保存 */
+const KEY='14values-v1';let S={ans:{},pos:0,done:null};
+const load=()=>{try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.ans)S=d}catch{}};
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+let view='home',shown=null,mine=true,dl=null,lang='ja',L,U,A;
+
+/* 言語 */
+const FONT={ja:'Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900',zh:'Noto+Sans+SC:wght@500;700;900',tw:'Noto+Sans+TC:wght@500;700;900',ko:'Black+Han+Sans&family=Noto+Sans+KR:wght@500;700;900'};
+$('lang').innerHTML=Object.entries(LANG).map(([k,l])=>`<option value="${k}">${l.name}</option>`).join('');
+/* ja.html などの言語別ページでは、html の data-page がその言語になる */
+const page=document.documentElement.dataset.page;
+const guess=()=>{if(LANG[page])return page;try{const s=localStorage.getItem(KEY+'-lang');if(LANG[s])return s}catch{}for(const l of navigator.languages||[navigator.language||'']){const k=/^zh.*(hant|tw|hk|mo)/i.test(l)?'tw':l.slice(0,2).toLowerCase();if(LANG[k])return k}return'en'};
+const setLang=k=>{lang=k;L=LANG[k];U=L.ui;A=L.ax;document.documentElement.lang={zh:'zh-Hans',tw:'zh-Hant'}[k]||k;document.title=U.title;$('lang').value=k;
+  const h=`https://fonts.googleapis.com/css2?family=${FONT[k]||FONT.ja}&display=swap`;if($('font').href!==h)$('font').href=h;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=U[e.dataset.t]);
+  $('ttl').innerHTML=esc(U.title).replace(/ (\(.*\))$/,' <span>$1</span>');
+  $('lead').innerHTML=esc(U.lead).replace('{8v}','<a href="https://github.com/8values/8values.github.io" target="_blank" rel="noopener">8values</a>');
+  $('diff').innerHTML=U.diff.map(x=>`<li>${esc(x)}</li>`).join('');$('score').innerHTML=U.score.map(x=>`<p>${esc(x)}</p>`).join('');$('card').alt=U.alt;
+  $('legend').innerHTML=AXES.map((a,i)=>{const p=[52,46,54,47,53,46,51][i];return `<div class="band">${side(i,0,p)}${side(i,1,100-p)}</div>`}).join('');
+  $('all').innerHTML=L.id.map((x,i)=>ideo(i)).join('')};
+$('lang').onchange=e=>{setLang(e.target.value);try{localStorage.setItem(KEY+'-lang',lang)}catch{}if(page)try{history.replaceState(null,'',lang+'.html'+location.hash)}catch{}draws()};
+
+/* 部品 */
+const icon=(i,r)=>`<span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${r?AXES[i].ri:AXES[i].li}"/></svg></span>`;
+const col=(i,r)=>r?`background:${AXES[i].rc};color:${AXES[i].rt};--on:${AXES[i].rc}`:`background:${AXES[i].lc};color:${AXES[i].lt};--on:${AXES[i].lc}`;
+const side=(i,r,p)=>`<button class="side${r?' r':''}" style="width:${p}%;${col(i,r)}" data-ax="${i}" data-r="${r}">${icon(i,r)}<span><b>${esc(A[i][1+r])}</b><small>${esc(A[i][4+r])}</small></span></button>`;
+const wiki=i=>{const own=L.id[i][2],host=!own?'en':lang==='tw'?'zh':lang,dir=!own?'wiki':{zh:'zh-cn',tw:'zh-tw'}[lang]||'wiki';return (own||LANG.en.id[i][2]).split(';').map((t,j,z)=>`<a href="https://${host}.wikipedia.org/${dir}/${encodeURIComponent(t.replace(/ /g,'_'))}" target="_blank" rel="noopener">${esc((own?U.wiki:U.wikiEn)+(z.length>1?': '+t:''))}</a>`).join('')};
+const ideo=(i,m)=>`<div><h3>${esc(L.id[i][0])}</h3>${m==null?'':`<b>${esc(U.close)} ${m.toFixed(0)}</b><div class="m"><i style="width:${m}%"></i></div>`}<p class="sub">${esc(L.id[i][1])}</p><div class="wk">${wiki(i)}</div></div>`;
+
+/* 軸の説明 */
+const sheet=(i,r)=>{const a=A[i],me=view==='result'&&shown?step(shown[i]):-1;$('sh').textContent=a[0];
+  const val=r=>`<div class="val" style="${col(i,r)}">${icon(i,r)}<b>${esc(a[1+r])}</b><p>${esc(a[4+r])}</p></div>`;
+  $('shb').innerHTML=`<p>${esc(a[3])}</p>${val(r)}${val(1-r)}<div><h3>${esc(U.topics)}</h3><p>${esc(a[6])}</p></div><div><h3>${esc(U.scale)}</h3><ol>${a[7].map((t,j)=>`<li class="${j===me?'me':''}" style="border-color:${j<3?AXES[i].lc:j>3?AXES[i].rc:'#8a8a92'}"><span>${esc(t)}</span>${j===me?`<span>${mine?esc(U.you)+' ':''}${esc(j>3?a[2]:a[1])} ${f(j>3?100-shown[i]:shown[i])}</span>`:''}</li>`).join('')}</ol></div>`;
+  $('sheet').showModal();$('sheet').scrollTop=0};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ax]');if(b)sheet(+b.dataset.ax,+b.dataset.r)});
+$('shx').onclick=()=>$('sheet').close();
+$('sheet').onclick=e=>{if(e.target===$('sheet'))$('sheet').close()};
+
+const go=v=>{view=v;for(const i of['home','quiz','result'])$(i).hidden=i!==v;$('nav').hidden=v==='home';$('nav').textContent=v==='quiz'?U.quit:U.top;scrollTo(0,0)};
+const setHash=h=>{try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{if(h)location.hash=h}};
+
+/* 最初の画面 */
+const homeText=()=>{const c=Object.keys(S.ans).length,mid=c>0&&c<N;$('resume').hidden=!mid;$('resume').textContent=fill(U.resume,{c,n:N});$('start').className=mid?'wide':'main';$('start').textContent=c?U.restart:U.start;$('last').hidden=!S.done};
+const home=()=>{setHash('');homeText();go('home')};
+
+/* 質問 */
+const ask=()=>{const i=ORDER[S.pos];$('qnum').textContent=fill(U.qnum,{a:S.pos+1,n:N});$('pb').firstElementChild.style.width=100*S.pos/N+'%';
+  $('qtext').innerHTML=`<div>${esc(L.q[i])}${i===6?`<div id="qnote">${esc(L.note)}</div>`:''}</div>`;
+  $('ans').innerHTML=U.ans.map((l,j)=>`<button class="a${j}" data-a="${j}" aria-pressed="${S.ans[i]===j}">${esc(l)}${S.ans[i]===j?`<small>(${esc(U.prev)})</small>`:''}</button>`).join('');
+  $('back').disabled=S.pos===0;$('fwd').disabled=S.ans[i]==null;$('fwd').textContent=S.pos===N-1?U.see:U.fwd};
+const next=()=>{const miss=ORDER.findIndex(i=>S.ans[i]==null);if(S.pos<N-1)S.pos++;else if(miss>=0)S.pos=miss;else{S.done=score(S.ans);S.doneAns={...S.ans};keep();return show(S.done,true)}keep();ask()};
+const answer=a=>{S.ans[ORDER[S.pos]]=a;next()};
+const quiz=()=>{setHash('');go('quiz');ask()};
+$('ans').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.a)};
+$('back').onclick=()=>{if(S.pos){S.pos--;keep();ask()}};
+$('fwd').onclick=()=>{if(S.ans[ORDER[S.pos]]!=null)next()};
+const restart=()=>{S.ans={};S.pos=0;keep();quiz()};
+$('start').onclick=$('again').onclick=restart;
+$('resume').onclick=()=>{const m=ORDER.findIndex(i=>S.ans[i]==null);S.pos=m<0?0:m;quiz()};
+$('last').onclick=()=>show(S.done,true);
+$('top').onclick=$('nav').onclick=home;
+addEventListener('keydown',e=>{if(view!=='quiz'||e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.target===$('lang'))return;if(/^[1-5]$/.test(e.key)){e.preventDefault();answer(+e.key-1)}else if(e.key==='ArrowLeft'){e.preventDefault();$('back').click()}else if(e.key==='ArrowRight'){e.preventDefault();$('fwd').click()}});
+
+/* 結果 */
+const f=x=>x.toFixed(1)+'%';
+const resultText=()=>{const v=shown,r=rank(v),n=i=>L.id[i][0];
+  $('rlead').textContent=mine?U.mine:U.shared;$('rname').textContent=n(r[0].i);$('rdesc').textContent=L.id[r[0].i][1];$('rwiki').innerHTML=wiki(r[0].i);
+  const pin=(i,r)=>`<button style="${col(i,r)}" data-ax="${i}" data-r="${r}" aria-label="${esc(A[i][1+r])}">${icon(i,r)}</button>`;
+  $('flag').innerHTML=AXES.map((a,i)=>`<div class="ax"><div class="cap"><b>${esc(A[i][1])}<span>${f(v[i])}</span></b><p>${esc(A[i][0])}: ${esc(A[i][7][step(v[i])])}</p><b><span>${f(100-v[i])}</span>${esc(A[i][2])}</b></div><div class="track"><i style="width:${v[i]}%;background:${a.lc}"></i><i style="width:${100-v[i]}%;background:${a.rc}"></i>${pin(i,0)}${pin(i,1)}</div></div>`).join('');
+  $('near').innerHTML=r.slice(0,5).map(x=>ideo(x.i,x.m)).join('');$('far').textContent=fill(U.far,{x:n(r[r.length-1].i)});
+  const Z=S.doneAns||S.ans;$('logsec').hidden=!mine;
+  if(mine)$('log').innerHTML=K.map((k,a)=>`<h3>${esc(A[a][0])} (${esc(A[a][1])} / ${esc(A[a][2])})</h3><ul>${QW.map((q,i)=>main(q)===k&&Z[i]!=null?`<li><span>${esc(L.q[i])}</span><b>${esc(U.ans[Z[i]])}</b></li>`:'').join('')}</ul>`).join('');
+  $('msg').textContent='';draw(v,r);const l=lang;document.fonts?.ready.then(()=>shown===v&&lang===l&&draw(v,r))};
+const show=(v,own)=>{shown=v;mine=own;setHash('r-'+v.map(x=>Math.round(x*10)).join('-'));go('result');resultText()};
+
+/* 結果の画像。縦長 1080x1350、横長 1600x900 */
+let shape='p';try{if(localStorage.getItem(KEY+'-shape')==='l')shape='l'}catch{}
+const framed=(()=>{try{return self!==top}catch{return true}})();
+const draw=(v,r)=>{const P=shape==='p',c=document.createElement('canvas'),x=c.getContext('2d'),w=c.width=P?1080:1600,h=c.height=P?1350:900,cs=getComputedStyle($('rname')),D=cs.fontFamily,B=getComputedStyle(document.body).fontFamily,DW=cs.fontWeight,INK='#141416',SUB='#55555c',n=i=>L.id[i][0];
+  const tx=(s,X,Y,font,co,al='left',max)=>{x.font=font;x.fillStyle=co;x.textAlign=al;max?x.fillText(s,X,Y,max):x.fillText(s,X,Y)};
+  const words=s=>['ja','zh','tw'].includes(lang)?[...s].reduce((o,ch)=>{if(o.length&&(/[、。，．）」』”%ー々っゃゅょッャュョァィゥェォ・；：]/.test(ch)||/[（「『“]$/.test(o[o.length-1])||/[A-Za-z0-9]/.test(ch)&&/[A-Za-z0-9]$/.test(o[o.length-1])))o[o.length-1]+=ch;else o.push(ch);return o},[]):s.split(/(?<= )/);
+  const wrap=(s,max)=>{const out=[''];for(const q of words(s)){const k=out.length-1;if(out[k]&&x.measureText((out[k]+q).trimEnd()).width>max)out.push(q);else out[k]+=q}return out.map(q=>q.trimEnd())};
+  /* 幅と行数に収まる大きさを探す */
+  const fit=(s,max,lines,size,min,f)=>{for(let z=size;;z-=2){x.font=f(z);const o=wrap(s,max);if(z<=min||o.length<=lines&&o.every(q=>x.measureText(q).width<=max))return[z,o]}};
+  const disp=z=>`${DW} ${z}px ${D}`,body=z=>`500 ${z}px ${B}`,bold=z=>`700 ${z}px ${B}`;
+  const row=(i,x0,x1,pl,pr,y,bh,fs)=>{const a=AXES[i],W=x1-x0,p=W*v[i]/100,by=y+fs+18,cy=by+bh/2,R=bh/2-8;
+    tx(`${A[i][1]} ${f(v[i])}`,x0+pl,y+fs,bold(fs),INK);tx(`${f(100-v[i])} ${A[i][2]}`,x1-pr,y+fs,bold(fs),INK,'right');tx(`${A[i][0]}: ${A[i][7][step(v[i])]}`,(x0+pl+x1-pr)/2,y+fs-1,bold(fs-5),SUB,'center',W-pl-pr-fs*17);
+    x.fillStyle=a.lc;x.fillRect(x0,by,p,bh);x.fillStyle=a.rc;x.fillRect(x0+p,by,W-p,bh);
+    for(const [X,bg,fg,d] of[[x0+pl+R,a.lc,a.lt,a.li],[x1-pr-R,a.rc,a.rt,a.ri]]){for(const [q,co] of[[R+4,INK],[R+2,'#fff'],[R-1,bg]]){x.fillStyle=co;x.beginPath();x.arc(X,cy,q,0,7);x.fill()}
+      const k=R*1.2/24;x.save();x.translate(X-12*k,cy-12*k);x.scale(k,k);x.strokeStyle=fg;x.lineWidth=2;x.lineCap=x.lineJoin='round';x.stroke(new Path2D(d));x.restore()}};
+  const name=n(r[0].i),desc=L.id[r[0].i][1],near=r.slice(1,4).map(q=>n(q.i)),url=framed||!/^https?:$/.test(location.protocol)?'':(location.host+location.pathname).replace(/\/((index|ja|en|es|zh|tw|ko)(\.html)?)?$/,'');
+  x.fillStyle='#fff';x.fillRect(0,0,w,h);
+  if(P){const M=52;tx(U.title,M,66,bold(28),SUB,'left',url?w-2*M:undefined);
+    const[z,o]=fit(name,w-2*M,1,84,38,disp);tx(o.join(' '),M,158,disp(z),INK,'left',w-2*M);
+    const[dz,dl]=fit(desc,w-2*M,2,31,22,body);dl.forEach((q,i)=>tx(q,M,212+i*(dz+13),body(dz),INK));
+    AXES.forEach((a,i)=>row(i,0,w,M-6,M-6,284+i*145,76,29));
+    tx(url||U.next+near.join(U.sep),M,h-26,bold(25),SUB,'left',w-2*M)}
+  else{const M=60,cw=560;x.font=bold(27);tx(U.title,M,82,bold(27),SUB,'left',cw);
+    const[z,o]=fit(name,cw,3,86,40,disp);let y=120+z;o.forEach(q=>{tx(q,M,y,disp(z),INK,'left',cw);y+=z*1.18});
+    const[dz,dl]=fit(desc,cw,5,33,24,body);y+=6;dl.forEach(q=>{tx(q,M,y,body(dz),INK);y+=dz*1.5});
+    const nl=near.length;let yy=h-54-(url?56:0)-(nl-1)*42;tx(U.next.replace(/[:：]\s*$/,''),M,yy-42,bold(25),SUB,'left',cw);near.forEach((q,i)=>tx(q,M,yy+i*42,bold(29),INK,'left',cw));
+    if(url)tx(url,M,h-40,bold(25),SUB,'left',cw);
+    AXES.forEach((a,i)=>row(i,680,w,16,48,22+i*125,68,26))}
+  $('card').src=c.toDataURL('image/png');$('card').width=w;$('card').height=h;
+  document.querySelectorAll('[data-shape]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.shape===shape))};
+document.querySelectorAll('[data-shape]').forEach(b=>b.onclick=()=>{shape=b.dataset.shape;try{localStorage.setItem(KEY+'-shape',shape)}catch{}$('msg').textContent='';draw(shown,rank(shown))});
+const png=()=>new Blob([Uint8Array.from(atob($('card').src.split(',')[1]),c=>c.charCodeAt(0))],{type:'image/png'}),fname=()=>`14values-${shape==='p'?'portrait':'landscape'}.png`;
+
+$('copy').onclick=async()=>{const r=rank(shown),n=q=>L.id[q.i][0],t=`${U.title}\n${n(r[0])}\n`+A.map((a,i)=>`${a[0]}: ${a[1]} ${f(shown[i])} / ${a[2]} ${f(100-shown[i])} (${a[7][step(shown[i])]})`).join('\n')+`\n${U.next}${r.slice(1,4).map(n).join(U.sep)}`;
+  try{await navigator.clipboard.writeText(t);$('msg').textContent=U.copied}catch{$('msg').textContent=U.copyFail}};
+if(window.claude?.use)window.claude.use('downloads').then(d=>{if(d){dl=d;$('save').hidden=false}}).catch(()=>{});
+if(!framed)$('save').hidden=false;
+$('save').onclick=async()=>{try{const data=png(),filename=fname();
+  if(dl)await dl.save({filename,data});else{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click()}$('msg').textContent=U.saved}catch{$('msg').textContent=U.saveFail}};
+/* スマホなどの共有メニュー。使えるときだけボタンを出す */
+try{if(!framed&&navigator.canShare?.({files:[new File([''],'a.png',{type:'image/png'})]}))$('share').hidden=false}catch{}
+$('share').onclick=async()=>{try{await navigator.share({files:[new File([png()],fname(),{type:'image/png'})],text:`${U.title} ${L.id[rank(shown)[0].i][0]} ${location.href.split('#')[0]}`})}catch(e){if(e?.name!=='AbortError')$('msg').textContent=U.saveFail}};
+
+/* 起動 */
+const draws=()=>{go2();if(view==='home')homeText();else if(view==='quiz')ask();else resultText()};
+const go2=()=>{$('nav').textContent=view==='quiz'?U.quit:U.top};
+const route=()=>{const m=/^#r((?:-\d{1,4}){7})$/.exec(location.hash);if(!m)return false;const v=m[1].slice(1).split('-').map(x=>+x/10);if(v.some(x=>x>100))return false;show(v,!!S.done&&S.done.every((x,i)=>Math.abs(x-v[i])<.05));return true};
+addEventListener('hashchange',route);
+const start=d=>{load();if(d?.S)S=d.S;setLang(LANG[d?.lang]?d.lang:guess());if(route())return;if(d?.view==='quiz')return quiz();if(d?.view==='result'&&d.shown)return show(d.shown,d.mine);home()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,view,shown,mine,lang}));
+if(hot?.ready)hot.ready(start);else start(hot?.data);
+}
+</script>
+
+
+</body>
+</html>
